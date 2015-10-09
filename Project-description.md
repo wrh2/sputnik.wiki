@@ -1,6 +1,6 @@
-**Initial Project Proposals**
-**1)**
-**PSAS CubeSat Communications Board**  
+**Initial Project Proposals**  
+**1)**  
+**PSAS CubeSat Communications Board**    
 **Project Proposal**  
 
 Project Team   
