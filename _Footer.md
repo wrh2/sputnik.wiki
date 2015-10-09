@@ -7,7 +7,7 @@
 
 
 
-	Project team  
+	**Project team**  
 o	Jake Heath -- Electrical Engineering, Electromagnetics  
 o	Saroj Bardewa -- Computer Engineering, Embedded Systems  
 o	Shan Quinney -- Electrical Engineering, RF Analog  
