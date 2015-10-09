@@ -13,7 +13,7 @@ I believe the challenging aspect of this project is designing a separate device 
 
 
 
-`				Decision Making Process 
+				Decision Making Process 
 
 Project Decision  criteria:
 Difficulty		→ How complex is the idea?
