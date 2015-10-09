@@ -1,5 +1,5 @@
 **Initial Project Proposals**  
-**1)PSAS CubeSat Communications Board**     
+**1) PSAS CubeSat Communications Board**     
 
 Project Team   
 o	Jake Heath -- Electrical Engineering, Electromagnetics  
@@ -13,18 +13,10 @@ A CubeSat is a miniature satellite that can be used for scientific research in s
 
 Since practicum is only 10 weeks, the development of the actual CubeSat and ground station is out of the purview of this project. Instead, the objective is to create device that is capable of satisfactory communication for a CubeSat or ground station that can be used for further development.
 
-The device will contain a microcontroller with an integrated transceiver that will be responsible for operating peripherals using standard protocols such as UART, I2C, SPI, etc. and communicating information to another device that is exactly like it. Therefore, at least two of said device will need to be produced for demonstration purposes.
-
-
-
-
+The device will contain a microcontroller with an integrated transceiver that will be responsible for operating peripherals using standard protocols such as UART, I2C, SPI, etc. and communicating information to another device that is exactly like it. Therefore, at least two of said device will need to be produced for demonstration purposes.  
   
   
-
-
-
-
-**2)Cell Phone Detector Circuit**  
+**2) Cell Phone Detector Circuit**  
 
 This project would be to help locate a phone by sensing the RF signal being broadcast by the phone and lighting up a sensor or producing a sound when the phone is nearby. In a best case scenario, we could create a metal detector like device which would produce a higher rate of signal providing the user with a location detector when it came to looking for their phone.  
 
