@@ -9,7 +9,7 @@ Shan Quinney<br>
 Each of us has contributed one idea that we feel meet the requirements for the practicum. These ideas are summarized in a brief paragraph below.
 
 
-<b>Design a Digital Book Scanner</b>
+<p align="center"> <b>Design a Digital Book Scanner</b>
 
 The common scanners available in the market today take significant amount of time and labor to scan large documents such as books and datasheets. Someone has to spend time flipping the pages of a book, and scan them one at a time. Although there are some digital book scanners available in the market, they are pretty expensive. It might be a good idea to build a cheap digital book scanner that can scan multiple pages at the same time. The main brain of the system will be a processor that takes inputs from touch sensors, and scan multiple pages simultaneously. The microprocessor will control laser lights and motors that scan the pages. The scanned pages could be saved in pdf and other editable forms.
 
@@ -66,5 +66,4 @@ A CubeSat is a miniature satellite that can be used for scientific research in s
 Since practicum is only 10 weeks, the development of the actual CubeSat and ground station is out of the purview of this project. Instead, the objective is to create device that is capable of satisfactory communication for a CubeSat or ground station that can be used for further development.
 
 The device will contain a microcontroller with an integrated transceiver that will be responsible for operating peripherals using standard protocols such as UART, I2C, SPI, etc. and communicating information to another device that is exactly like it. Therefore, at least two of said device will need to be produced for demonstration purposes.
-
 
