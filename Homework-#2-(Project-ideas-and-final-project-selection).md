@@ -33,17 +33,17 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 
 
 
-The decision process
+<b>The decision process</b>
 
 
 `			
 
 Project Decision  criteria:
-Difficulty		→ How complex is the idea?
+Difficultypadding-left:5em→ How complex is the idea?
 Research		→ How much we have to look outside of what we already know?
 Fun			→ Is it entertaining?
 Interest		→ Is it relevant to your coursework?
-Usefulness	→ How useful is it? Does it meet  consumer needs?
+Usefulness	        → How useful is it? Does it meet  consumer needs?
 Cool factor		→ How unique is the idea? 
 Time			→ How long does it take?
 Cost 			→ Cost of materials, cost to produce and cost for the team.
