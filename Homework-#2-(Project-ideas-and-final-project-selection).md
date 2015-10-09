@@ -1,10 +1,10 @@
 
 Our practicum team is comprised of the following four students:<br>
 
-Will Harrington
-Saroj Bardewa
-Jake Heath
-Shan Quinney
+Will Harrington<br>
+Saroj Bardewa<br>
+Jake Heath<br>
+Shan Quinney<br>
 
 Each of us has contributed one idea that we feel meet the requirements for the practicum. These ideas are summarized in a brief paragraph below.
 
