@@ -1,5 +1,5 @@
 
-Our practicum team is comprised of the following four students:
+Our practicum team is comprised of the following four students:<br>
 
 Will Harrington
 Saroj Bardewa
