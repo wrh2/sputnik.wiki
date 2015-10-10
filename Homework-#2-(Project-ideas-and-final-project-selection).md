@@ -47,7 +47,7 @@ Project Decision criteria:<br>
 <em>Cool factor</em>→ How unique is the idea? <br>
 <em>Time</em>→ How long does it take?<br>
 <em>Cost</em>→ Cost of materials, cost to produce and cost for the team.<br>
-Note: For cost, 1 = $1000+ 10 = $0 (negligible) 
+Note: For cost, 1 = $1000 (or more) 10 = $0 (negligible) 
 
 Criteria weight:  Determined by averaging the  votes, where 1= least important and 5 = more important
 Project points : 1-10, integer numbers. Here,1 = lowest and 10 = highest
