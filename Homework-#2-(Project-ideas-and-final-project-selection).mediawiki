@@ -9,7 +9,7 @@ Shan Quinney
 <hr />
 Each of us has contributed one idea that we feel meet the requirements for the practicum and a brief summary of our proposals are listed below.<br>
 <br>
-<b>Design a Digital Book Scanner</b><br><br>
+<i>Design a Digital Book Scanner</i><br><br>
 The common scanners available in the market today take significant amount of time and labor to scan large documents such as books and datasheets. Someone has to spend time flipping the pages of a book, and scan them one at a time. Although there are some digital book scanners available in the market, they are pretty expensive. It might be a good idea to build a cheap digital book scanner that can scan multiple pages at the same time. The main brain of the system will be a processor that takes inputs from touch sensors, and scan multiple pages simultaneously. The microprocessor will control laser lights and motors that scan the pages. The scanned pages could be saved in pdf and other editable forms.<br>
 <br>
 <b>Design an electronic level for a shaving razor</b><br><br>
