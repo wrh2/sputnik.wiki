@@ -27,7 +27,7 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 <hr />
 <b>The decision making process</b><br>
 <br>
-Table 1:Decision Matrix<br>
+Table: Decision Matrix<br>
 <table style="width:100%">
 <tr>
 <td><b>Project</b></td>
