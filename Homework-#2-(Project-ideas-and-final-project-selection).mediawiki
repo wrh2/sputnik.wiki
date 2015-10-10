@@ -39,7 +39,7 @@ Note: For cost, 1 = $1000 (or more) 10 = $0 (negligible)<br>
 Each member cast a vote and the total votes were averaged and rounded to the nearest integer value. The votes were cast on a scale of one to 10, with 10 being the highest.<br>
 The Criteria weight was determined by averaging each member's vote. Here, 1 is least important and 5 is most important.<br>
 <hr />
-<b>Group practicum project</b?
+<b>Group practicum project</b>
 We have decided to pursue the PSAS proposal for our practicum project. A brief proposal for this project is given below.
 
 A CubeSat is a miniature satellite that can be used for scientific research in space. It has a volume of one liter (10cm cube), and has a mass of no more than 1.33kg. A ground station is a radio station located on earth that is designed for communication with spacecraft.
