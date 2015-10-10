@@ -28,8 +28,7 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 <b>The decision making process</b><br>
 <table style="width:100%">
 <tr>
-<b>
-<td>Project</td>
+<td><b>Project</b></td>
 <td>Cost</td> 
 <td>Time</td>
 <td>Difficulty</td>
@@ -39,7 +38,6 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 <td>Usefulness</td>
 <td>Fun</td>
 <td>Total</td>
-</b>
 </tr>
 <tr>
 <td>PSAS</td>
