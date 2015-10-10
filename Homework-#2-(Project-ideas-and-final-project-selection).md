@@ -39,7 +39,7 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 `			
 
 Project Decision  criteria:
-Difficulty<&#09;>→ How complex is the idea?
+Difficulty&Tab;→ How complex is the idea?
 Research		→ How much we have to look outside of what we already know?
 Fun			→ Is it entertaining?
 Interest		→ Is it relevant to your coursework?
