@@ -29,15 +29,15 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 <table style="width:100%">
 <tr>
 <td><b>Project</b></td>
-<td>Cost</td> 
-<td>Time</td>
-<td>Difficulty</td>
-<td>Cool Factor</td>
-<td>Interest</td>
-<td>Research</td>
-<td>Usefulness</td>
-<td>Fun</td>
-<td>Total</td>
+<td><b>Cost</b></td> 
+<td><b>Time</b></td>
+<td><b>Difficulty</b></td>
+<td><b>Cool Factor</b></td>
+<td><b>Interest</b></td>
+<td><b>Research</b></td>
+<td><b>Usefulness</b></td>
+<td><b>Fun</b></td>
+<td><b>Total</b></td>
 </tr>
 <tr>
 <td>PSAS</td>
@@ -97,7 +97,7 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 <td>2.3</td>
 <td>2</td>
 <td>5</td>
-<td>285</td>
+<td><b>Total=285</b></td>
 </tr>
 </table>
 <br>
