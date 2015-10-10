@@ -34,9 +34,9 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 
 
 <b>The decision process</b>
-/Users/soquinney/Desktop/project_matrix.png
 
-<img src="project_matrix">
+
+<img src="project_matrix.png">
 
 `			
 
