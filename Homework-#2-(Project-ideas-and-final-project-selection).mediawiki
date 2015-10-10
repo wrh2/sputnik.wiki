@@ -7,7 +7,7 @@ Jake Heath<br>
 Shan Quinney
 
 <hr />
-<b>Project Proposals</b><br>
+<b>Project Proposals</b><br><br>
 Each of us has contributed one idea that we feel meet the requirements for the practicum and a brief summary of our proposals are listed below.<br>
 <br>
 <i>Design a Digital Book Scanner</i><br><br>
