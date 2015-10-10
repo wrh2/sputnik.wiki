@@ -112,9 +112,9 @@ Project Decision criteria:<br>
 <em>Cool factor</em>→ How unique is the idea? <br>
 <em>Time</em>→ How long does it take?<br>
 <em>Cost</em>→ Cost of materials, cost to produce and cost for the team.<br>
-Note: For cost, 1 = $1000 (or more) 10 = $0 (negligible)<br>
-There are a total of 285 points that can be awarded to a proposed project.<br>
-Each member cast a vote and the total votes were averaged and rounded to the nearest integer value. The votes were cast on a scale of one to 10, with 10 being the highest.<br>
+Note: For cost, 1 = $1000 (or more) 10 = $0 (negligible)<br><br>
+There are a total of 285 points that can be awarded to a proposed project.<br><br>
+Each member cast a vote and the total votes were averaged and rounded to the nearest integer value. The votes were cast on a scale of one to 10, with 10 being the highest.<br><br>
 The Criteria weight was determined by averaging each member's vote. Here, 1 is least important and 5 is most important.<br>
 <hr />
 <b>Group practicum project</b><br><br>
