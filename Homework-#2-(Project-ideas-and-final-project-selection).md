@@ -51,14 +51,6 @@ Note: For cost, 1 = $1000 (or more) 10 = $0 (negligible)<br>
 Each member cast a vote and the total votes were averaged and rounded to the nearest integer value. The votes were cast on a scale of one to 10, with 10 being the highest.<br>
 The Criteria weight was determined by averaging each member's vote. Here, 1 is least important and 5 is most important.<br>
 
-Each member cast a vote and the total votes were averaged and rounded to the nearest integer value. The votes were cast on a scale of one to 10, with 10 being the highest.
-
-
-
-
-
-
-
 
 
 We have decided to pursue the PSAS proposal for our practicum project. A brief proposal for this project is given below.
