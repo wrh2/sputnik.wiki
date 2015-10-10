@@ -9,18 +9,18 @@ Shan Quinney
 <hr />
 Each of us has contributed one idea that we feel meet the requirements for the practicum and a brief summary of our proposals are listed below.<br>
 <br>
-<b>Design a Digital Book Scanner</b><br>
+<b>Design a Digital Book Scanner</b><br><br>
 The common scanners available in the market today take significant amount of time and labor to scan large documents such as books and datasheets. Someone has to spend time flipping the pages of a book, and scan them one at a time. Although there are some digital book scanners available in the market, they are pretty expensive. It might be a good idea to build a cheap digital book scanner that can scan multiple pages at the same time. The main brain of the system will be a processor that takes inputs from touch sensors, and scan multiple pages simultaneously. The microprocessor will control laser lights and motors that scan the pages. The scanned pages could be saved in pdf and other editable forms.<br>
 <br>
-<b>Design an electronic level for a shaving razor</b><br>
+<b>Design an electronic level for a shaving razor</b><br><br>
 I am proposing a simple electronic level that can detect when a shaving razor is at a user-defined angle. The device will attach to a commercially available razor and have an indicator that lets the user know that the razor is at or is not at the desired angle. This could be achieved by a red (bad) and green (good) LED or by a pleasant tone (good). The device should be accurate to +/- 2 degrees and should be easily calibrated.
 
 There is a second part to the device, which I believe will be the most creative and challenging part, this is to devise a way to keep the user’s head level during the shaving process.<br>
 <br>
-<b>Design a communication board for a CubeSat PSAS project</b><br>
+<b>Design a communication board for a CubeSat PSAS project</b><br><br>
 The goal of this project is to rapidly prototype a device for the Portland State Aerospace Society that can be used for communication between a CubeSat and a ground station. This board will aid in the development of their mission to launch a CubeSat into Lower Earth Orbit (LEO).<br>
 
-<b>Cell Phone Detector</b><br>
+<b>Cell Phone Detector</b><br><br>
 This project would be to help locate a phone by sensing the RF signal being broadcast by the phone and lighting up a sensor or producing a sound when the phone is nearby. In a best case scenario, we could create a metal detector like device which would produce a higher rate of signal providing the user with a location detector when it came to looking for their phone.
 The device itself would need to be able to detect RF signals in the range of 0.3 to 9GHz since this is the operating frequency of cell phones. This project’s purpose would be to have the range of detection be a few meters and have a narrow band of detection to pinpoint phone location as opposed to detecting all phones within a large range area.
 <hr />
