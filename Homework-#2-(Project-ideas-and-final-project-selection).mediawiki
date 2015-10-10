@@ -63,6 +63,42 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 <td>4</td>
 <td>169</td>
 </tr>
+<tr>
+<td>Scanner</td>
+<td>5</td>
+<td>2</td>
+<td>2</td>
+<td>8</td>
+<td>10</td>
+<td>3</td>
+<td>6</td>
+<td>6</td>
+<td>156</td>
+</tr>
+<tr>
+<td>Cell Finder</td>
+<td>7</td>
+<td>7</td>
+<td>6</td>
+<td>5</td>
+<td>7</td>
+<td>5</td>
+<td>7</td>
+<td>7</td>
+<td>185</td>
+</tr>
+<tr>
+<td>Criteria Weight</td>
+<td>5</td>
+<td>3</td>
+<td>3.2</td>
+<td>5</td>
+<td>3</td>
+<td>2.3</td>
+<td>2</td>
+<td>5</td>
+<td>285</td>
+</tr>
 </table>
 <br>
 Project Decision criteria:<br>
