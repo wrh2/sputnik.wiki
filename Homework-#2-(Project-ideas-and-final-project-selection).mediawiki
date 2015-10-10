@@ -1,10 +1,10 @@
 <b>Team</b><br><br>
 Our practicum team is comprised of the following four students:<br>
 
-Will Harrington<br>
-Saroj Bardewa<br>
-Jake Heath<br>
-Shan Quinney
+Will Harrington - Computer Engineering, Embedded Systems<br>
+Saroj Bardewa - Computer Engineering, Embedded Systems<br>
+Jake Heath - Electrical Engineering, Electromagnetics<br>
+Shan Quinney - Electrical Engineering, Analog/RF<br>
 
 <hr />
 <b>Project Proposals</b><br><br>
