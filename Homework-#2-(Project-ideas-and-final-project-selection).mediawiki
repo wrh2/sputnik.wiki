@@ -26,6 +26,8 @@ This project would be to help locate a phone by sensing the RF signal being broa
 The device itself would need to be able to detect RF signals in the range of 0.3 to 9GHz since this is the operating frequency of cell phones. This project’s purpose would be to have the range of detection be a few meters and have a narrow band of detection to pinpoint phone location as opposed to detecting all phones within a large range area.
 <hr />
 <b>The decision making process</b><br>
+<br>
+Table 1:Decision Matrix<br>
 <table style="width:100%">
 <tr>
 <td><b>Project</b></td>
@@ -40,7 +42,7 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 <td><b>Total</b></td>
 </tr>
 <tr>
-<td>PSAS</td>
+<td><i>PSAS</i></td>
 <td>10</td>
 <td>3</td>
 <td>4</td>
@@ -52,7 +54,7 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 <td>220</td>
 </tr>
 <tr>
-<td>razor</td>
+<td><i>razor</i></td>
 <td>8</td>
 <td>9</td>
 <td>7</td>
@@ -64,7 +66,7 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 <td>169</td>
 </tr>
 <tr>
-<td>Scanner</td>
+<td><i>Scanner</i></td>
 <td>5</td>
 <td>2</td>
 <td>2</td>
@@ -76,7 +78,7 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 <td>156</td>
 </tr>
 <tr>
-<td>Cell Finder</td>
+<td><i>Cell Finder</i></td>
 <td>7</td>
 <td>7</td>
 <td>6</td>
