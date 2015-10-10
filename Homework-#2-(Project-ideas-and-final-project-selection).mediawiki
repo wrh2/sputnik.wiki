@@ -54,7 +54,7 @@ Table: Decision Matrix<br>
 <td><b>220</b></td>
 </tr>
 <tr>
-<td><i>razor</i></td>
+<td><i>Razor</i></td>
 <td>8</td>
 <td>9</td>
 <td>7</td>
@@ -78,7 +78,7 @@ Table: Decision Matrix<br>
 <td>156</td>
 </tr>
 <tr>
-<td><i>Cell Finder</i></td>
+<td><i>Cell Detector</i></td>
 <td>7</td>
 <td>7</td>
 <td>6</td>
