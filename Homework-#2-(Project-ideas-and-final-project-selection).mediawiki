@@ -97,7 +97,7 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 <td>2.3</td>
 <td>2</td>
 <td>5</td>
-<td><b>Total=285</b></td>
+<td><b>285 (Total)</b></td>
 </tr>
 </table>
 <br>
