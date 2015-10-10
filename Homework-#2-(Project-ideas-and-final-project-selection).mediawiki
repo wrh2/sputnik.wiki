@@ -28,12 +28,12 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 <b>The decision making process</b><br>
 <table style="width:100%">
   <tr>
-    <td>Jill</td>
+    <td>Project</td>
     <td>Smith</td> 
     <td>50</td>
   </tr>
   <tr>
-    <td>Eve</td>
+    <td>Cost</td>
     <td>Jackson</td> 
     <td>94</td>
   </tr>
