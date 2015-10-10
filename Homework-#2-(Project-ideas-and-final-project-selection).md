@@ -6,7 +6,7 @@ Saroj Bardewa<br>
 Jake Heath<br>
 Shan Quinney<br>
 
-Each of us has contributed one idea that we feel meet the requirements for the practicum. These ideas are summarized in a brief paragraph below.
+Each of us has contributed one idea that we feel meet the requirements for the practicum. These ideas are summarized below.<br>
 
 
 <p align="center"> <b>Design a Digital Book Scanner</b>
