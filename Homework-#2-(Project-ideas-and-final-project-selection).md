@@ -38,15 +38,15 @@ The device itself would need to be able to detect RF signals in the range of 0.3
 
 `			
 
-Project Decision  criteria:
-Difficulty<blockquote>→ How complex is the idea?
-Research		→ How much we have to look outside of what we already know?
-Fun			→ Is it entertaining?
-Interest		→ Is it relevant to your coursework?
-Usefulness	        → How useful is it? Does it meet  consumer needs?
-Cool factor		→ How unique is the idea? 
-Time			→ How long does it take?
-Cost 			→ Cost of materials, cost to produce and cost for the team.
+Project Decision criteria:
+<em>Difficulty</em>→ How complex is the idea?<br>
+<em>Research</em>→ How much we have to look outside of what we already know?<br>
+<em>Fun</em>→ Is it entertaining?<br>
+<em>Interest</em>→ Is it relevant to your coursework?<br>
+<em>Usefulness</em>→ How useful is it? Does it meet  consumer needs?<br>
+<em>Cool factor</em>→ How unique is the idea? <br>
+<em>Time</em>→ How long does it take?<br>
+<em>Cost</em>→ Cost of materials, cost to produce and cost for the team.<br>
 Note: For cost, 1 = $1000+ 10 = $0 (negligible) 
 
 Criteria weight:  Determined by averaging the  votes, where 1= least important and 5 = more important
