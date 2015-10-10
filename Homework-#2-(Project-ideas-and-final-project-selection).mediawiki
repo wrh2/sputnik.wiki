@@ -99,7 +99,7 @@ Table: Decision Matrix<br>
 <td>2.3</td>
 <td>2</td>
 <td>5</td>
-<td><b>285 (Total)</b></td>
+<td> </td>
 </tr>
 </table>
 <br>
