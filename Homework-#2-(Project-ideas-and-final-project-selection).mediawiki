@@ -26,6 +26,18 @@ This project would be to help locate a phone by sensing the RF signal being broa
 The device itself would need to be able to detect RF signals in the range of 0.3 to 9GHz since this is the operating frequency of cell phones. This project’s purpose would be to have the range of detection be a few meters and have a narrow band of detection to pinpoint phone location as opposed to detecting all phones within a large range area.
 <hr />
 <b>The decision making process</b><br>
+<table style="width:100%">
+  <tr>
+    <td>Jill</td>
+    <td>Smith</td> 
+    <td>50</td>
+  </tr>
+  <tr>
+    <td>Eve</td>
+    <td>Jackson</td> 
+    <td>94</td>
+  </tr>
+</table>
 <br>
 Project Decision criteria:<br>
 <em>Difficulty</em>→ How complex is the idea?<br>
