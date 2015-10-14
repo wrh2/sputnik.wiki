@@ -1,5 +1,5 @@
 <b>Team</b><br><br>
-Our practicum team is comprised of the following four students:<br>
+Our practicum team is comprised of the following five students:<br>
 
 Will Harrington - Computer Engineering, Embedded Systems<br>
 Saroj Bardewa - Computer Engineering, Embedded Systems<br>
