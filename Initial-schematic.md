@@ -1,0 +1,1 @@
+[Initial schematic of C3](https://github.com/wrh2/ECE411/blob/master/eagle/psas_c3_sch.png)
