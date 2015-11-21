@@ -124,5 +124,5 @@ Each member cast a vote and the total votes were averaged and rounded to the nea
 The Criteria weight was determined by averaging each member's vote. Here, 1 is least important and 5 is most important.<br>
 <hr />
 <b>Group practicum project</b><br><br>
-Due to careful evaluation of the results from our decision matrix, the group has decided to pursue the PSAS proposal for our practicum project. Below is a brief write-up of the project.<br><br>
+Due to careful evaluation of the results from our decision matrix, the group has decided to pursue the PSAS proposal for our practicum project.<br><br>
 
