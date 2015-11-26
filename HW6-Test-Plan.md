@@ -27,8 +27,9 @@ Saroj Bardewa<br>
 William Harrington<br><br></b>
 </p>
 
-<p align="center"><b>
-Table of Contents</b></p>
+<b>
+Table of Contents</b><br>
+
 [Revision History](https://github.com/wrh2/ECE411/wiki/HW6-Test-Plan#revision-history)<br>
 [1.0 Introduction](https://github.com/wrh2/ECE411/wiki/HW6-Test-Plan#10-introduction)<br>
 [2.0 Reference Documents](https://github.com/wrh2/ECE411/wiki/HW6-Test-Plan#20-reference-documents)<br>
