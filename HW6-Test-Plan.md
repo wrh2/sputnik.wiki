@@ -29,7 +29,7 @@ William Harrington<br><br></b>
 
 <p align="center"><b>
 Table of Contents</b></p>
-[Test](https://github.com/wrh2/ECE411/wiki/HW6-Test-Plan#L100)
+[Test](https://github.com/wrh2/ECE411/wiki/HW6-Test-Plan#revision-history)
 
 
 ######Revision History<br><br>
