@@ -282,7 +282,12 @@ Image 2 . Response of rev. 4 filter after capacitor change showing pass band and
 </p>
 
 #####Documents
-[Filter](https://github.com/wrh2/ECE411/blob/master/RF_Materials/Antenna_Filters/Filter_documentation.docx?raw=true)<br>
-[Amplifier](https://github.com/wrh2/ECE411/blob/master/RF_Materials/Antenna_Filters/Amplifier_documentation.docx?raw=true)<br>
+[Filter](https://github.com/wrh2/ECE411/blob/master/RF_Materials/Antenna_Filters/Filter_documentation.docx?raw=true)
+[Amplifier](https://github.com/wrh2/ECE411/blob/master/RF_Materials/Antenna_Filters/Amplifier_documentation.docx?raw=true)
 [Proto-Board Rev.1-3](https://github.com/wrh2/ECE411/blob/master/RF_Materials/Antenna_Filters/Rev_3_filter.docx?raw=true)
 [Proto-Board Rev.4](https://github.com/wrh2/ECE411/blob/master/RF_Materials/Antenna_Filters/Rev_4_filter.docx?raw=true)
+[LTSpice Filter Designs](https://github.com/wrh2/ECE411/tree/master/RF_Materials/Antenna_Filters/LTSpice_filter_designs)
+[Eagle Designs](https://github.com/wrh2/ECE411/tree/master/RF_Materials/Antenna_Filters/eagle_designs)
+[Amplifier Datasheets](https://github.com/wrh2/ECE411/tree/master/RF_Materials/Antenna_Filters/power_amplifiers)
+[Prototype Photos](https://github.com/wrh2/ECE411/tree/master/RF_Materials/Antenna_Filters/prototype_photos)
+
