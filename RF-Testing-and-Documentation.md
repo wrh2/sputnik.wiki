@@ -292,5 +292,5 @@ Image 2 . Response of rev. 4 filter after capacitor change showing pass band and
 [Amplifier Datasheets](https://github.com/wrh2/ECE411/tree/master/RF_Materials/Antenna_Filters/power_amplifiers)<br>
 [Prototype Photos](https://github.com/wrh2/ECE411/tree/master/RF_Materials/Antenna_Filters/prototype_photos)<br><br>
 
-#####Spice Simulations
+#####Simulations
 [Simulation](https://github.com/wrh2/ECE411/raw/master/RF_Materials/Simulations/project%20front%20end%20433.asc)
