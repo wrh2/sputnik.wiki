@@ -8,9 +8,7 @@ C3 Board</b></p>
 </p>  
 
 <p align="center">
-Test Plan, Homework #6<br> 
 T05 CubeSat C3<br> 
-11-25-2015<br>   
 ECE411, fall 2015<br> 
 Mark Faust<br>   
 Andrew Greenburg<br>   
