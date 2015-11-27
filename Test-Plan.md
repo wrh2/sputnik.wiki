@@ -1,5 +1,3 @@
-[Test Plan (docx)](https://github.com/wrh2/ECE411/blob/master/HW6_Testing/HW6_Rev2.docx)
-
 <p align="center"><b>Portland State Aerospace Society
 C3 Board</b></p>
 <p align="center">
