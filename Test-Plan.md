@@ -66,7 +66,7 @@ Four of the tests listed in this document will contain detailed test case descri
 <h3>5.0 System Tests</h3> 
 #####5.1 Module Tests <br>
 #####5.1.1 Power System<br>
-#####5.1.1.1 Battery charger<br>
+######5.1.1.1 Battery charger<br>
 To test that the battery charger is properly supplying power to the voltage regulator, the following tests can be performed.<br>
 If there is a USB connection on the USB port, a voltage of 4.5V  – 5.5 V, as specified in the USB protocol, should be measured at the input of the battery charger. The same voltage should be measured at the output of the battery charger.<br>
 
@@ -76,7 +76,7 @@ If the USB connection and the battery are both present, a voltage of 4.5V – 5.
 To test that the battery charger is properly charging the battery, the following test can be performed.
 Drain the battery as much as possible and then connect it to the device with a USB connection present. The battery voltage should gradually rise over time. The charger current configuration for the battery charger is 200mA so charge time may be long for the 1000mAh battery.<br><br>
 
-#####5.1.1.2 Voltage regulator <br>
+######5.1.1.2 Voltage regulator <br>
 To test that the voltage regulator is receiving power from either the battery (if connected) or the USB port, the following tests can be performed.<br>
 If there is a USB connection on the USB port, a voltage of 4.5V  – 5.5 V, as specified in the USB protocol, should be measured at the input of the regulator. A voltage of 3.3V should be measured at the output of the regulator.<br>
 If the USB connection is absent and the battery is connected, a voltage of approximately 3.7V should be measured at the input of the regulator. A voltage of the 3.3V should be measured at the output of the regulator.<br>
