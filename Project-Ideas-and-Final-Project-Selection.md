@@ -2,11 +2,13 @@
 <b>Project Proposals</b><br><br>
 Each of us has contributed one idea that we feel meet the requirements for the practicum and a brief summary of our proposals are listed below.<br>
 <br>
-[Digital Book Scanner](https://github.com/wrh2/ECE411/wiki/Project-Ideas-and-Final-Project-Selection#design-a-digital-book-scanner)<br>
+
+[Digital Book Scanner](https://github.com/wrh2/ECE411/wiki/Project-Ideas-and-Final-Project-Selection#design-a-digital-book-scanner)
 [Electronic Level for a Shaving Razor](https://github.com/wrh2/ECE411/wiki/Project-Ideas-and-Final-Project-Selection#design-a-electronic-level-for-a-shaving-razor)<br>
 [Communication Board for a CubeSat (PSAS project)](https://github.com/wrh2/ECE411/wiki/Project-Ideas-and-Final-Project-Selection#design-a-communication-board-for-a-cubesat-psas-project)<br>
 [Cell Phone Detector](https://github.com/wrh2/ECE411/wiki/Project-Ideas-and-Final-Project-Selection#design-a-cell-phone-detector)<br>
 [Decision Process and Matrix](https://github.com/wrh2/ECE411/wiki/Project-Ideas-and-Final-Project-Selection#decision-process-and-matrix)<br>
+[Group Practicum Decision](https://github.com/wrh2/ECE411/wiki/Project-Ideas-and-Final-Project-Selection#group-practicum-project)
 
 <h5>Design a Digital Book Scanner</h5>
 The common scanners available in the market today take significant amount of time and labor to scan large documents such as books and datasheets. Someone has to spend time flipping the pages of a book, and scan them one at a time. Although there are some digital book scanners available in the market, they are pretty expensive. It might be a good idea to build a cheap digital book scanner that can scan multiple pages at the same time. The main brain of the system will be a processor that takes inputs from touch sensors, and scan multiple pages simultaneously. The microprocessor will control laser lights and motors that scan the pages. The scanned pages could be saved in pdf and other editable forms.<br>
@@ -120,5 +122,5 @@ There are a total of 285 points that can be awarded to a proposed project.<br><b
 Each member cast a vote and the total votes were averaged and rounded to the nearest integer value. The votes were cast on a scale of one to 10, with 10 being the highest.<br><br>
 The Criteria weight was determined by averaging each member's vote. Here, 1 is least important and 5 is most important.<br>
 <hr />
-<b>Group practicum project</b><br><br>
+<h5>Group practicum project</h5>
 Due to careful evaluation of the results from our decision matrix, the group has decided to pursue the PSAS proposal for our practicum project.<br><br>
