@@ -1,13 +1,29 @@
-###Welcome to the ECE411 wiki for PSAS's CubeSAT communication board project!
+<p align="center"><b>Portland State Aerospace Society
+C3 Board</b></p>
+<p align="center">
+(Command, Control, Communications)</p>
 
-<b>Team</b><br>
-Our practicum team is comprised of the following five students:<br>
+<p align="center">
+<img src = "http://www.nasa.gov/images/content/429961main_cubesat_1.jpg">
+</p>  
 
-Will Harrington - Computer Engineering, Embedded Systems<br>
-Saroj Bardewa - Computer Engineering, Embedded Systems<br>
-Michael Mathis - Computer Engineering, Embedded Systems<br>
-Jake Heath - Electrical Engineering, Electromagnetics<br>
-Shan Quinney - Electrical Engineering, Analog/RF<br>
+<p align="center">
+Test Plan, Homework #6<br> 
+T05 CubeSat C3<br> 
+11-25-2015<br>   
+ECE411, fall 2015<br> 
+Mark Faust<br>   
+Andrew Greenburg<br>   
+</p>  
+
+<p align="center"><b>
+T05- Team<br>
+Jake Heath<br>
+Mike Mathis<br>
+Shan Quinney<br>
+Saroj Bardewa<br>
+William Harrington<br><br></b>
+</p>
 
 <b>Goal</b><br>
 The goal of this project is to rapidly prototype a device for the Portland State Aerospace Society that can be used for communication between a CubeSat and a ground station. This board will aid in the development of their mission to launch a CubeSat into Lower Earth Orbit (LEO).
