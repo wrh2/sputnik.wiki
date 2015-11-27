@@ -1,10 +1,11 @@
 <p align="center"><b>RF Filter Design Documentation</b></p>
 
 <b>Table of Contents</b><br>
-[Front End Filter Design](https://github.com/wrh2/ECE411/wiki/RF-Testing-and-Documentation/_edit#front-end-filter-design)<br>
-[Power Amplifier](https://github.com/wrh2/ECE411/wiki/RF-Testing-and-Documentation/_edit#power-amplifier)
+[Front End Filter Design](https://github.com/wrh2/ECE411/wiki/RF-Testing-and-Documentation#front-end-filter-design)<br>
+[Power Amplifier](https://github.com/wrh2/ECE411/wiki/RF-Testing-and-Documentation#power-amplifier)
 <br>
-[Proto-Board Testing](https://github.com/wrh2/ECE411/wiki/RF-Testing-and-Documentation/_edit#proto-board-testing)<br><br>
+[Proto-Board Testing](https://github.com/wrh2/ECE411/wiki/RF-Testing-and-Documentation#proto-board-testing)<br>
+[Documents](https://github.com/wrh2/ECE411/wiki/RF-Testing-and-Documentation#documents)<br><br>
 
 #####Front End Filter Design
 Part of our practicum project involves the front end design for the CubeSat transceiver. This includes the signal filter(s), external signal amplification, and system antenna.
