@@ -27,8 +27,8 @@ Saroj Bardewa<br>
 William Harrington<br><br></b>
 </p>
 
-<b>
-Table of Contents</b><br>
+
+####Table of Contents<br>
 
 [Revision History](https://github.com/wrh2/ECE411/wiki/HW6-Test-Plan#revision-history)<br>
 [1.0 Introduction](https://github.com/wrh2/ECE411/wiki/HW6-Test-Plan#10-introduction)<br>
@@ -36,10 +36,18 @@ Table of Contents</b><br>
 [3.0 Overview](https://github.com/wrh2/ECE411/wiki/HW6-Test-Plan#30-overview)<br>
 [4.0 Pre-Test Preparation](https://github.com/wrh2/ECE411/wiki/HW6-Test-Plan#40-pre-test-preparation)<br>
 [5.0 System Tests](https://github.com/wrh2/ECE411/wiki/HW6-Test-Plan#50-system-tests)<br>
+<br>
 
+####Revision History<br>
 
-######Revision History<br><br>
+Revision  | Date | Changes | Authors |
+------------- | ------------ | ---------- | ---------- |
+1.00  | 11/21/2015 | Initial Release | Shan Quinney |
+1.01  | 11/22/2015 | RF Tests | Shan Quinney, Jake Heath |
+1.02  | 11/21/2015 | JTAG Tests | Saroj Bardewa |
+1.03  | 11/21/2015 | GPIO Tests | Saroj Bardewa |
 
+<br>
 <h3>1.0 Introduction</h3>
 #####1.1 Purpose<br>
 The purpose of this document is to outline a comprehensive test plan for the first version of the CubeSat C3 project. The test plan is intended to be as complete as possible, but with an understanding that all test vectors cannot be possibly covered. There are however four crucial tests that are covered in detail.
@@ -57,6 +65,11 @@ No authorities or witnesses outside of the group will be required to be present 
 
 <h3>2.0 Reference Documents</h3>
 #####2.1 Design Documentation
+
+<p align="center">
+<img src = "http://i.imgur.com/gl2APea.jpg">
+</p>  
+
 The level 1 diagram for the project is displayed above. Here, the main units or modules of the board are displayed along with interconnections between modules. Each module will be given a functional unit test to verify functionality. Interface tests will be conducted to test the interface between adjacent modules.
 <i>Note: Other important reference information can be found at the team wiki.</i>
 <br><br>
@@ -125,9 +138,18 @@ Test the s21 parameter of the front end. Here, we expect to have a pass band cap
 We expect to attenuate the 2nd harmonic by 40dB or more.<br>
 By connecting the network analyzer to the SMA connector on the main board we will be able to test the s21 parameter. The VNA will need to be calibrated using the calibration kit in the lab. This calibration will include the proper frequency range needed for our signal. A useful range will be to set the minimum frequency to 100 MHz and the maximum frequency to 1GHz. This will allow us to measure the response of the filter of our desired 436.5 MHz signal and the 2nd harmonic of this signal.<br><br>
 
+<p align="center">
+<img src = "http://i.imgur.com/Ods7hcu.png?1">
+</p>  
+
+
 #####5.1.7 RF Antenna<br>
 Test the antenna’s ability to transfer data over the intended RF band at a specified distance. Here, we expect to have a signal transmitted and received from both boards in the 436.5MHz range over the distance of about 5-6 meters. The antenna length will then be altered based on the strength of the signal and its ability to stay within the range of our intended frequency. Note: this is not a finite test. We are simply testing to see how well the antenna behaves basted on expected results and previous modular tests.<br>  
 We can perform this test using the network analyzer to determine the frequency range and gain of our antennas directly, and then perform another test to confirm that the boards are capable of communication with each other once we’ve confirmed their length with the VNA. The second test will likely have to wait until the firmware for the board is developed to send a ping and will likely be one of the final tests of the project.<br><br>
+
+<p align="center">
+<img src = "http://i.imgur.com/w1TRBhw.png?1">
+</p>  
 
 #####5.2 Interface Tests<br>
 #####5.2.1 RF Front End to Integrated Transceiver<br>
@@ -137,8 +159,17 @@ The s11 parameter will test how well the impedance of the front-end matches the 
 #####5.2.2 JTAG to MCU<br>
 Test the interface between JTAG and MCU.  We will connect JTAG header to the board, which will be our main channel to communicate to MCU unit.  The tri-colored LEDs on the board should light up when JTAG is connected. This will further indicate that MCU is able to detect the connection of JTAG.<br><br>
 
+<p align="center">
+<img src = "http://i.imgur.com/fJauNXl.png?1">
+</p>  
+
 #####5.2.3 MCU to GPIO<br>
 Test the interface between MCU and GPIO. Here we will write, compile and feed in C code to make the signal on some selected GPIO pins go high. We will use a multimeter to check the voltage level at those pins. Having a high voltage level on the signal will indicate that the interface between MCU and the GPIO pin is properly setup.<br><br>
+
+<p align="center">
+<img src = "http://i.imgur.com/8T4TAkH.png">
+</p>  
+
 
 #####5.3 Complete System Test<br>
 Test the ability to send a RF signal from one board to another to turn on an LED. This test will be conducted after all of the other test have been successfully tested.
