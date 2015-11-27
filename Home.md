@@ -1,4 +1,4 @@
-###Welcome to the ECE411 wiki for the communication board for PSAS's CubeSAT project!
+###Welcome to the ECE411 wiki for PSAS's CubeSAT communication board project!
 
 The goal of this project is to rapidly prototype a device for the Portland State Aerospace Society that can be used for communication between a CubeSat and a ground station. This board will aid in the development of their mission to launch a CubeSat into Lower Earth Orbit (LEO).
 
