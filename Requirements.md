@@ -1,7 +1,3 @@
-[Requirements Document (PDF format)](https://github.com/wrh2/ECE411/tree/master/requirements/product_development_specification.pdf)
-
-[Requirements Document (LaTex Source)](https://github.com/wrh2/ECE411/tree/master/requirements/product_development_specification.tex)
-
 ##Product Development Specification
 <br>
 
@@ -39,3 +35,8 @@
 * Be capable of sending/receiving data packets
 * Be capable of operation in space temperature range (-30C to 60C )
 * Comply with Federal Aviation Administration (FAA) regulatory requirements
+
+###Documents
+[Requirements Document (PDF format)](https://github.com/wrh2/ECE411/tree/master/requirements/product_development_specification.pdf)
+
+[Requirements Document (LaTex Source)](https://github.com/wrh2/ECE411/tree/master/requirements/product_development_specification.tex)
