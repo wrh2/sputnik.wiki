@@ -23,6 +23,10 @@ Saroj Bardewa<br>
 William Harrington<br><br></b>
 </p>
 
+
+<p align="center"><b>Hello!</b></p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Welcome to the wiki for the PSAS C3 CubeSAT project. Below is a small statement on the goal of our project. Please use the links on the <b>right</b> for more information on the project. Have fun!
+
 <p align="center"><b>Goal</b></p>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The goal of this project is to rapidly prototype a device for the Portland State Aerospace Society that can be used for communication between a CubeSat and a ground station. This board will aid in the development of their mission to launch a CubeSat into Lower Earth Orbit (LEO).
 
