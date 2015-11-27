@@ -145,4 +145,4 @@ Test the interface between MCU and GPIO. Here we will write, compile and feed in
 Test the ability to send a RF signal from one board to another to turn on an LED. This test will be conducted after all of the other test have been successfully tested.
 
 #####Documents
-[Test Plan Document](https://github.com/wrh2/ECE411/blob/master/HW6_Testing/HW6_Rev2.docx)
+[Test Plan Document](https://github.com/wrh2/ECE411/blob/master/HW6_Testing/HW6_Rev2.docx?raw=true)
