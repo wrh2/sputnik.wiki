@@ -1,5 +1,5 @@
-##Product Development Specification
-<br>
+<p align="center"><b>Product Development Specification</b></p>
+
 
 #####Customer Requirements
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The Portland State Aerospace Society (PSAS) needs a device that can be used for command, control, communications between a <b>CubeSAT</b> and a <b>ground station</b>. A <b>CubeSAT</b> is a miniature satellite that can be used for scientific research in space. It has a volume of one liter (10cm cube), and has a mass of no more than 1.33kg. A <b>ground station</b> is a radio station located on earth that is designed for communication with spacecraft. Development of such a device is not trivial as it will need to eventually be "space ready" (for example being able to operate in -30C to 150C temperature ranges and withstand ionizing radiation from space environment)  and will require multiple phases of development.<br>
