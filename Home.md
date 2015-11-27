@@ -8,14 +8,14 @@ C3 Board</b></p>
 </p>  
 
 <p align="center">
-T05 CubeSat C3<br> 
+<b>T05 CubeSat C3</b><br> 
 ECE411, Fall 2015<br> 
 Mark Faust<br>   
 Andrew Greenberg<br>   
 </p>  
 
 <p align="center"><b>
-T05- Team<br>
+<u>Team members</u><br>
 Jake Heath<br>
 Mike Mathis<br>
 Shan Quinney<br>
