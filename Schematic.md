@@ -1,4 +1,4 @@
-###Schematic & Board Diagrams
+<p align="center"><b>Schematic & Board Diagrams</b></p>
 
 <b>Schematic Photos</b>
 
