@@ -1,6 +1,12 @@
 <p align="center"><b>RF Filter Design Documentation</b></p>
 
-####Front End Filter Design
+<b>Table of Contents</b><br>
+[Front End Filter Design](https://github.com/wrh2/ECE411/wiki/RF-Testing-and-Documentation/_edit#front-end-filter-design)<br>
+[Power Amplifier](https://github.com/wrh2/ECE411/wiki/RF-Testing-and-Documentation/_edit#power-amplifier)
+<br>
+[Proto-Board Testing](https://github.com/wrh2/ECE411/wiki/RF-Testing-and-Documentation/_edit#proto-board-testing)<br><br>
+
+#####Front End Filter Design
 Part of our practicum project involves the front end design for the CubeSat transceiver. This includes the signal filter(s), external signal amplification, and system antenna.
 Antenna and Filter(s)<br>
 
@@ -81,9 +87,6 @@ Notes:
 4. The above filter design included an error that omitted the appropriate input impedance of the source. This fix is included in the rev. 2 design and will be documented below.
 
 
-
-
-
 Rev. 1 Eagle schematic and board layout
 
 <p align="center">
@@ -94,13 +97,6 @@ Rev. 1 Eagle schematic and board layout
 </p>
 
 Note: The SMA connector part footprint was custom designed, as it was not found in the included parts library. On the rev.2 version, the pads are made smaller and slightly closer together to fit the part better.
-
-
-
-
-
-
-
 
 
 LTSpice simluations Rev.2
@@ -136,8 +132,6 @@ Rev. 2 Eagle schematic and board layout
 Here, I am using a much tighter construction with components laid out almost next to each other so that the transmission lines are as short as possible. We are still using transmission lines that are not ideal. The ideal lines require a width that is about twice as wide and therefore are harder to work with in Eagle. A future plan will be to figure out how to make the wider transmission lines work with the pad size for the 0603 component parts.
 
 
-
-
 LTSpice simluations Cauer Filter Design
 I have just started working on a new design using a Cauer (elliptic) filter. I am using Elsie filter design software for this filter and am impressed with its frequency response.  The schematic, below, shows the response of the design after changing component values to those that should be available in the IEEE store.
 
@@ -164,3 +158,130 @@ And, of course, this filter has a great bidirectional response…
 </p>
 
 However, we decided that such a small pass-band would be extremely difficult to pinpoint in our design with the tools at our disposal. With this in mind, we stuck with using the Rev. 2 design since it has a larger pass-band that would allow more leeway.
+
+#####Power Amplifier
+Notes on power amplifiers:<br>
+I have been collecting some info on possible external amplifiers for the transceiver. So far, I have downloaded data sheets for four different amps. My favorite thus far is the PGA-102+. Below I list some reasons why:<br>
+* 3.3V operation
+* 50MHz to 6GHz operation
+* About 30dBm output IP3 at 3.3V<br>
+
+Note: We may want to consider making the amp switchable so that it only draws max power if the signal is week.
+
+#####Proto-Board Testing
+
+Below are a couple of images taken from the output of the VNA that demonstrate the frequency response of the 3rd generation filter that we are designing for practicum this fall. In the first image, the response of the filter is shown with the pass band indicated by markers 1 and 2. Marker 3 is the intended signal of the filter - 436.5 MHz. Here, the desired frequency is slightly outside of the pass band.
+Image 1. 3rd Rev pass band response without modification
+
+<p align="center">
+<img src="http://i.imgur.com/MXrrEL0.png">
+</p>
+
+In the image below, marker 3 shows the intended location of the 2nd harmonic of our 436.5 MHz signal. Here, the measured frequency is 647.41 MHz, which is well below the desire frequency of 873 MHz. Idealy, the 2nd harmonic will fall into the “dip” seen in the image. This is an intended result of the elliptical filter.
+Image 2. 3rd Rev 2nd harmonic response without modification
+
+<p align="center">
+<img src="http://i.imgur.com/MJOxBdu.png">
+</p>
+
+In the next several images I intend to demonstarate how making a few modifications to the filter board improves the response of the filter. These modifications were carried out in two steps and each step will be analyzed individualy. Of note, no actual components were changed during these modifications.
+First, I added copper tape to both the top and bottom edges of the board. I also soldered the SMA connectors to the ground plane on the bottom of the board. This, in essence, connects the lower and upper ground planes. In the image below, we see that after the modification was performed, the center frequency in the “dip” of the filter has increased by about 50 MHz. Also, the attenuation has increased from -49dB to -57dB at this frequency.
+Image 3. 3rd Rev 2nd harmonic response with first modification
+
+<p align="center">
+<img src="http://i.imgur.com/l8QifG9.png">
+</p>
+
+Below, the 2nd harmonic of our signal is only -37dB down (we desire -40dB or greater).
+Image 4. 3rd Rev 2nd harmonic response with first modification
+
+<p align="center">
+<img src="http://i.imgur.com/H56YtG4.png">
+</p>
+
+The final modification to the filter included drilling vias through the board to connect the bottom and top ground planes at specific points on the board. Most of the vias were placed next to the grounded side of components. Wire was used through the vias to connect the top and bottom layers by soldering the wire to either side. 
+The pass band of the fitler is shown below. Here our signal is inside the bass band, but it is still to the far right. 
+Image 5. 3rd Rev pass band response with final modification
+
+<p align="center">
+<img src="http://i.imgur.com/G7Jysar.png">
+</p>
+
+A close-up image of the pass band of the filter is shown below.
+Image 6. 3rd Rev pass band response (close-up) with final modification
+
+<p align="center">
+<img src="http://i.imgur.com/rUh1hKz.png">
+</p>
+
+The next image shows the attenuation of the 2nd harmonic of our 436.5 MHz signal. Here, we see that the 2nd harmonic isnow attenuated -48.8dB (it was -37dB before). Remember, we need at least -40dB attenuation of the second harmonic, so this will now meet specifictaion.
+Image 7. 3rd Rev 2nd harmonic response (close-up) with final modification
+
+<p align="center">
+<img src="http://i.imgur.com/owQMh00.png">
+</p>
+
+For comarison, the LTSpice simulation of this filter is shown below. It is interesting that the overall response is very simular between both the simulated filter and the built filter. The main difference is where the pass band of the two fall. The built filter is shifted down by about 50 MHz. 
+Image 8. LTSpice plot of filter
+
+<p align="center">
+<img src="http://i.imgur.com/53jgYSA.png">
+</p>
+
+Image 9. LTSpice schematic of filter with s11 and s21
+
+<p align="center">
+<img src="http://i.imgur.com/ofLPsjk.png">
+</p>
+
+Below is an image of the filter board after the vias were drilled. Note: for future designs, the vias will be incorporated into the design and fabricated by the router. Notice how most of the vias are plased next to grounded components. One via is foating in the ground plane. This process is loosly called “stapling”. I suggest using this technique to form a line of vias on the board where the copper tape is not feasable. In escence, we will create a box around the RF waveguides to connect the ground plane on the bottom layer to the ground plane on the top layer.
+Image 10. 3rd Rev board with via drillings
+
+<p align="center">
+<img src="http://i.imgur.com/c0gJOdt.png">
+</p>
+
+The image below shows the final design of this (3rd Rev) filter. The copper tape can be seen on the top and bottom of the board. Also, the solder joints are obvious where the vias were made and completed using wire. 
+Image 11. 3rd Rev board complete
+
+<p align="center">
+<img src="http://i.imgur.com/88ZdDC4.png">
+</p>
+
+For comparison, the 1st, 2nd, and 3rd versions of the filters are shown below. We were able to shrink the board down in size by moving components closer together in each version. Also, we added an AC blocking network to the final design so it actually has more components than the previous two.
+Image 12. 1st, 2nd, and 3rd Revs of the filter layout
+
+<p align="center">
+<img src="http://i.imgur.com/JFtX3BL.png">
+</p>
+
+Notes:
+This filter is far from perfect, but should be fine to use for practicum
+s11 needs some work. Currently we are passing about 60% - 70% of the signal at 436.5 MHz
+We need to determine the bandwidth of the signal that we are going to use for the CubeSat so that we can adjust the pass band of the filter accordingly.
+We could consider using tuneable capacitors to dial in the response of the next generation of this filter. I think we can choose 2 or 3 caps that will be significant enough in the response to make them tuneable. We can either tune them and leave them on the board or carefully desolder them and determine their actual capacitance by testing them at the signal frequency.
+
+######Rev4
+Today I made a few modifications to the rev. 3 filter that was discussed in the last document and measured the response on the VNA in the LID lab. My intentions were to improve two areas of the filter based on previous measurements. First, I hoped to move our signal of interest to the center of the pass band. Second, I hoped to improve the s11 response of the filter, and hence, improve the impedance match.<br>
+To improve the center frequency of the filter, I decided to increase the inductor, L1, in the elliptical section of the filter and measure the change in response. First, I tried increasing the inductor from 15nH to 16nH, which is a fairly modest increase. Here, little change was observed on the VNA. Of note, the inductors that we are using have a 5% tolerance, and therefore, the 1nH change was not significant enough to make a noticeable difference. I next tried an 18nH inductor. Here I could see some shift in frequency, but the second harmonic was no longer properly attenuated. I ended up replacing the 15nH inductor, as this exercise was looking unsatisfying.<br>
+I next removed the 15pF capacitor located at the beginning of the elliptical filter. I had noticed in simulation that varying this resistor over a small range had absolutely no effect on the “dip” created by the elliptical filter that we are using to attenuate the 2nd harmonic. I decided to use this cap to tune the impedance of the filter. In simulation, 12pF seemed to work really well, so this is the value I choose. To my satisfaction, the change in capacitance not only improved the impedance of the filter, it also centered the 436.5 MHz signal more in the pass band.<br>
+Below is an image of the response of the filter after this modification. The s11 parameter has improved to -22dB and the s21 parameter is less than a dB down. A quick, back-of-the-naplin calculation shows that the filter is passing about 90% of the signal.
+
+Image 1. Response of rev. 4 filter after capacitor change
+
+<p align="center">
+<img src="http://i.imgur.com/NVcjOC5.png">
+</p>
+
+The following image shows the attenuation of the second harmonic. Here, we wish to attenuate -40dB down, and indeed, we are getting around -42 dB at the required frequency.
+Image 2 . Response of rev. 4 filter after capacitor change showing pass band and 2nd harmonic
+
+<p align="center">
+<img src="http://i.imgur.com/MOX2uFV.png">
+</p>
+
+#####Documents
+[Filter](https://github.com/wrh2/ECE411/blob/master/RF_Materials/Antenna_Filters/Filter_documentation.docx?raw=true)<br>
+[Amplifier](https://github.com/wrh2/ECE411/blob/master/RF_Materials/Antenna_Filters/Amplifier_documentation.docx?raw=true)<br>
+[Proto-Board Rev.1-3](https://github.com/wrh2/ECE411/blob/master/RF_Materials/Antenna_Filters/Rev_3_filter.docx?raw=true)
+[Proto-Board Rev.4](https://github.com/wrh2/ECE411/blob/master/RF_Materials/Antenna_Filters/Rev_4_filter.docx?raw=true)
