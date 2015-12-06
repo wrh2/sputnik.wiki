@@ -70,7 +70,7 @@ Four of the tests listed in this document will contain detailed test case descri
 To test that the battery charger is properly supplying power to the voltage regulator, the following tests can be performed.<br>
 If there is a USB connection on the USB port, a voltage of 4.5V  – 5.5 V, as specified in the USB protocol, should be measured at the input of the battery charger. The same voltage should be measured at the output of the battery charger.<br>
 
-If the USB connection is absent and the battery is connected, a voltage of approximately 0V should be measured at the input of the battery charger. The voltage of the battery should be measured at the output of the battery charger.<br>
+If the USB connection is absent and the battery is connected, a voltage of approximately 0V should be measured at the input of the battery charger. The battery voltage should be measured on the VBAT pins of the battery charger, and the voltage of the battery should be measured at the output of the battery charger.<br>
 If the USB connection and the battery are both absent, a voltage of 0V should be measured at the output of the battery charger.<br>
 If the USB connection and the battery are both present, a voltage of 4.5V – 5.5V should be measured at the input of the battery charger. The output of voltage on the battery charger should be the same.
 To test that the battery charger is properly charging the battery, the following test can be performed.
