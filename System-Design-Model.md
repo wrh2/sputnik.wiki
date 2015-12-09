@@ -30,7 +30,7 @@
 <img src = "http://i.imgur.com/wnjnIoY.png">
 </p>
 <p align="center">
-<img src = "http://i.imgur.com/wnjnIoY.png">
+<img src = "http://i.imgur.com/QSbBO4f.png">
 </p>  
 
 #####Documentation
