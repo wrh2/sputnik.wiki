@@ -1,7 +1,7 @@
 
 <b>Project Proposals</b><br><br>
 Each of us has contributed one idea that we feel meet the requirements for the practicum and a brief summary of our proposals are listed below.<br><br>
-[Digital Book Scanner](https://github.com/wrh2/ECE411/wiki/Project-Ideas-and-Final-Project-Selection#design-a-digital-book-scanner)
+[Digital Book Scanner](https://github.com/wrh2/ECE411/wiki/Project-Ideas-and-Final-Project-Selection#design-a-digital-book-scanner)<br>
 [Electronic Level for a Shaving Razor](https://github.com/wrh2/ECE411/wiki/Project-Ideas-and-Final-Project-Selection#design-a-electronic-level-for-a-shaving-razor)<br>
 [Communication Board for a CubeSat (PSAS project)](https://github.com/wrh2/ECE411/wiki/Project-Ideas-and-Final-Project-Selection#design-a-communication-board-for-a-cubesat-psas-project)<br>
 [Cell Phone Detector](https://github.com/wrh2/ECE411/wiki/Project-Ideas-and-Final-Project-Selection#design-a-cell-phone-detector)<br>
