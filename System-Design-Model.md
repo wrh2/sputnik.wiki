@@ -7,23 +7,20 @@
 
 #####Block Diagram System Model
 <p align="center">
-<img src = "http://i.imgur.com/cH8CSXC.png">
+<img src = "http://i.imgur.com/7LKcWHJ.png">
 </p>  
 <p align="center">
-<img src = "http://i.imgur.com/gFbE4Z6.png">
+<img src = "http://i.imgur.com/yyPjkyS.png">
 </p>  
 <p align="center">
-<img src = "http://i.imgur.com/NZRoizC.png">
+<img src = "http://i.imgur.com/tmzhO3o.png">
 </p>  
 <p align="center">
-<img src = "http://i.imgur.com/aCq7bo1.png">
+<img src = "http://i.imgur.com/nA7oPLo.png">
 </p>  
 <p align="center">
-<img src = "http://i.imgur.com/k9IXBoK.png">
+<img src = "http://i.imgur.com/1GrPUhb.png">
 </p>  
-<p align="center">
-<img src = "http://i.imgur.com/MS43FV3.png">
-</p>
 
 #####UML System Model
 <p align="center">
