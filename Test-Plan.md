@@ -109,7 +109,7 @@ We expect to attenuate the 2nd harmonic by 40dB or more.<br>
 By connecting the network analyzer to the SMA connector on the main board we will be able to test the s21 parameter. The VNA will need to be calibrated using the calibration kit in the lab. This calibration will include the proper frequency range needed for our signal. A useful range will be to set the minimum frequency to 100 MHz and the maximum frequency to 1GHz. This will allow us to measure the response of the filter of our desired 436.5 MHz signal and the 2nd harmonic of this signal.<br><br>
 
 <p align="center">
-<img src = "http://i.imgur.com/Ods7hcu.png?1">
+<img src = "http://i.imgur.com/7aPc3Fx.png">
 </p>  
 
 
@@ -118,7 +118,7 @@ Test the antenna’s ability to transfer data over the intended RF band at a spe
 We can perform this test using the network analyzer to determine the frequency range and gain of our antennas directly, and then perform another test to confirm that the boards are capable of communication with each other once we’ve confirmed their length with the VNA. The second test will likely have to wait until the firmware for the board is developed to send a ping and will likely be one of the final tests of the project.<br><br>
 
 <p align="center">
-<img src = "http://i.imgur.com/w1TRBhw.png?1">
+<img src = "http://i.imgur.com/1jAK9wt.png">
 </p>  
 
 #####5.2 Interface Tests<br>
