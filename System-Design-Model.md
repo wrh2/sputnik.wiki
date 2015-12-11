@@ -7,10 +7,10 @@
 
 #####Block Diagram System Model
 <p align="center">
-<img src = "http://i.imgur.com/7LKcWHJ.png">
+<img src = "http://i.imgur.com/mRdatCS.png">
 </p>  
 <p align="center">
-<img src = "http://i.imgur.com/yyPjkyS.png">
+<img src = "http://i.imgur.com/pj9YyvC.png">
 </p>  
 <p align="center">
 <img src = "http://i.imgur.com/tmzhO3o.png">
