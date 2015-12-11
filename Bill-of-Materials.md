@@ -1,5 +1,5 @@
-#####BOM
+#####Bill of Materials
 
 <p align="center">
-<img src = "http://i.imgur.com/w1E36bI.png">
+<img src = "http://i.imgur.com/yTXsnW8.png?1">
 </p>  
