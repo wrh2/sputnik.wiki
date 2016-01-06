@@ -1,1 +1,0 @@
-[Final presentation (PowerPoint)](https://github.com/wrh2/ECE411/tree/master/Final%20Presentation%20Slides)
