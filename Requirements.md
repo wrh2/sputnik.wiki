@@ -39,9 +39,9 @@
 * Comply with Federal Aviation Administration (FAA) regulatory requirements
 
 #####Phase 0 Documents
-[Requirements Document (PDF format)](https://github.com/wrh2/ECE411/tree/master/requirements/product_development_specification.pdf)
+[Requirements Document (PDF format)](https://github.com/wrh2/sputnik/tree/master/requirements/product_development_specification.pdf)
 
-[Requirements Document (LaTex Source)](https://github.com/wrh2/ECE411/tree/master/requirements/product_development_specification.tex)
+[Requirements Document (LaTex Source)](https://github.com/wrh2/sputnik/tree/master/requirements/product_development_specification.tex)
 
 ## Phase 1
 &nbsp;&nbsp;&nbsp;&nbsp;The second phase of development involves further developing the hardware for the device module and making it space ready.
@@ -90,6 +90,6 @@ This phase of development is underway as of January 4, 2016. Below are the curre
 * Currently, none
 
 #####Phase 1 Documents
-[Requirements Document (PDF format)](https://github.com/wrh2/ECE411/tree/master/requirements/sputnik_product_development_specification.pdf)
+[Requirements Document (PDF format)](https://github.com/wrh2/sputnik/tree/master/requirements/sputnik_product_development_specification.pdf)
 
-[Requirements Document (LaTex Source)](https://github.com/wrh2/ECE411/tree/master/requirements/sputnik_product_development_specification.tex)
+[Requirements Document (LaTex Source)](https://github.com/wrh2/sputnik/tree/master/requirements/sputnik_product_development_specification.tex)
