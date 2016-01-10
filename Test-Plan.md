@@ -1,11 +1,11 @@
 ####Table of Contents<br>
 
-[Revision History](https://github.com/wrh2/ECE411/wiki/Test-Plan#revision-history)<br>
-[1.0 Introduction](https://github.com/wrh2/ECE411/wiki/Test-Plan#10-introduction)<br>
-[2.0 Reference Documents](https://github.com/wrh2/ECE411/wiki/Test-Plan#20-reference-documents)<br>
-[3.0 Overview](https://github.com/wrh2/ECE411/wiki/Test-Plan#30-overview)<br>
-[4.0 Pre-Test Preparation](https://github.com/wrh2/ECE411/wiki/Test-Plan#40-pre-test-preparation)<br>
-[5.0 System Tests](https://github.com/wrh2/ECE411/wiki/Test-Plan#50-system-tests)<br>
+[Revision History](https://github.com/wrh2/sputnik/wiki/Test-Plan#revision-history)<br>
+[1.0 Introduction](https://github.com/wrh2/sputnik/wiki/Test-Plan#10-introduction)<br>
+[2.0 Reference Documents](https://github.com/wrh2/sputnik/wiki/Test-Plan#20-reference-documents)<br>
+[3.0 Overview](https://github.com/wrh2/sputnik/wiki/Test-Plan#30-overview)<br>
+[4.0 Pre-Test Preparation](https://github.com/wrh2/sputnik/wiki/Test-Plan#40-pre-test-preparation)<br>
+[5.0 System Tests](https://github.com/wrh2/sputnik/wiki/Test-Plan#50-system-tests)<br>
 <br>
 
 ####Revision History<br>
@@ -145,4 +145,4 @@ Test the interface between MCU and GPIO. Here we will write, compile and feed in
 Test the ability to send a RF signal from one board to another to turn on an LED. This test will be conducted after all of the other test have been successfully tested.
 
 #####Documents
-[Test Plan Document](https://github.com/wrh2/ECE411/blob/master/HW6_Testing/HW6_Rev2.docx?raw=true)
+[Test Plan Document](https://github.com/wrh2/sputnik/blob/master/HW6_Testing/HW6_Rev2.docx?raw=true)
