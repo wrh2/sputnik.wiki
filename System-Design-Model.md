@@ -1,8 +1,8 @@
 #####Table of Contents
-[Block Diagram System Model](https://github.com/wrh2/ECE411/wiki/System-Design-Model#block-diagram-system-model)
+[Block Diagram System Model](https://github.com/wrh2/sputnik/wiki/System-Design-Model#block-diagram-system-model)
 <br> 
-[UML System Model](https://github.com/wrh2/ECE411/wiki/System-Design-Model#uml-system-model)<br>
-[Documentation](https://github.com/wrh2/ECE411/wiki/System-Design-Model#documentation)<br>
+[UML System Model](https://github.com/wrh2/sputnik/wiki/System-Design-Model#uml-system-model)<br>
+[Documentation](https://github.com/wrh2/sputnik/wiki/System-Design-Model#documentation)<br>
 <br>
 
 #####Block Diagram System Model
@@ -31,5 +31,5 @@
 </p>  
 
 #####Documentation
-[System Design and Modeling (PDF)](https://github.com/wrh2/ECE411/blob/master/HW5_Design_Diagrams/T05%20_%20CUBESAT%20HW05.pdf)<br>
-[System Design and Modeling (PPTX)](https://github.com/wrh2/ECE411/blob/master/HW5_Design_Diagrams/T05%20_%20CUBESAT%20HW05.pptx)
+[System Design and Modeling (PDF)](https://github.com/wrh2/sputnik/blob/master/HW5_Design_Diagrams/T05%20_%20CUBESAT%20HW05.pdf)<br>
+[System Design and Modeling (PPTX)](https://github.com/wrh2/sputnik/blob/master/HW5_Design_Diagrams/T05%20_%20CUBESAT%20HW05.pptx)
