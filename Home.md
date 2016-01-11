@@ -53,11 +53,4 @@ The resources contained within this git repository are for that purpose. Develop
 
 &nbsp;&nbsp;&nbsp;&nbsp;For phase 1 of development, our focus has now shifted to using the breakout board for further hardware development that entails a complete space-ready module.
 
-<p align="Left"><b>Table of Contents</b></p>
-* [Requirements](https://github.com/wrh2/sputnik/wiki/Requirements)
-* [RF Testing and Documentation](https://github.com/wrh2/sputnik/wiki/RF-Testing-and-Documentation)
-* [PCB Schematic and Board Layout](https://github.com/wrh2/sputnik/wiki/Schematic)
-* [Phase 0 Bill of Materials](https://github.com/wrh2/sputnik/wiki/Bill-of-Materials-for-Phase-0)
-* [Phase 0 Project Schedule](https://github.com/wrh2/sputnik/wiki/Phase-0-Project-Schedule)
-
  
