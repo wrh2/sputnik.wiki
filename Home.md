@@ -1,7 +1,5 @@
 <p align="center"><b>Portland State Aerospace Society
-C3/Sputnik Board</b></p>
-<p align="center">
-(Command, Control, Communications)</p>
+C3 (Command, Control, Communications) / Sputnik Board</b></p>
 
 <p align="center">
 <img src = "http://www.nasa.gov/images/content/429961main_cubesat_1.jpg">
