@@ -35,7 +35,7 @@ William Harrington<br><br></b>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Welcome to the wiki for the PSAS C3/Sputnik module project.
 
 <p align="Left"><b>Goal</b></p>
-&nbsp;&nbsp;&nbsp;&nbsp;The goal of this project is to rapidly prototype a device module for the Portland State Aerospace Society that can be used for communication between a CubeSat and a ground station. This device will essentially be a module that will become a part of their supporting infrastructure, aiding the development of their new mission to get a CubeSat into Lower Earth Orbit (LEO).
+&nbsp;&nbsp;&nbsp;&nbsp;The goal of this project is to rapidly prototype a device module for the Portland State Aerospace Society that can be used for command, control, and communications between a CubeSat and a ground station.
 
 &nbsp;&nbsp;&nbsp;&nbsp;A CubeSat is a miniature satellite that can be used for scientific research in space. It has a volume of one liter (10cm cube), and has a mass of no more than 1.33kg. A ground station is a radio station located on earth that is designed for communication with spacecraft.
 
