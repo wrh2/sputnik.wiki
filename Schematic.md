@@ -15,3 +15,7 @@
 <b>OshPark Board preview</b>
 
 [Board Preview](https://lh3.googleusercontent.com/-Rna-7XfiBtc/Vko9U9VvrBI/AAAAAAAAAsc/E8OhUnOTdfM/s500/2015-11-16.png)
+
+<b>EagleCAD Files</b>
+
+[Click here](https://github.com/wrh2/sputnik/tree/master/eagle)
