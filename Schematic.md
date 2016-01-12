@@ -12,7 +12,7 @@
 
 [Layout of C3 V2](http://i.imgur.com/gnHRuKK.png)
 
-<b>OshPark PCB Preview</b>
+<b>Phase 0 OshPark PCB Preview</b>
 
 [Board Preview](https://lh3.googleusercontent.com/-Rna-7XfiBtc/Vko9U9VvrBI/AAAAAAAAAsc/E8OhUnOTdfM/s500/2015-11-16.png)
 
