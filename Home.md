@@ -36,7 +36,7 @@ William Harrington<br><br></b>
 &nbsp;&nbsp;&nbsp;&nbsp;The goal of this project is to rapidly prototype a device module for the Portland State Aerospace Society that can be used for command, control, and communications between a CubeSat and a ground station.
 
 <p align="Left"><b>Background info</b></p>
-The resources contained within this git repository are for that purpose. Development began in September 2015 and is ongoing. This project is sponsored by the Portland State Aerospace Society. As part of their open-source initiative, all the contents in this repository fall under the GNU GPL v2. See the [license](https://github.com/wrh2/sputnik/blob/master/LICENSE.md) for more details.
+The resources contained within this git repository are for that purpose. Development began in September 2015 and is ongoing. This project is sponsored by the Portland State Aerospace Society. As part of their open-source initiative, all the contents in this repository fall under the GNU GPL v2 license. See the [license](https://github.com/wrh2/sputnik/blob/master/LICENSE.md) for more details.
 
 <p align="Left"><b>Some basics</b></p>
 &nbsp;&nbsp;&nbsp;&nbsp;A CubeSat is a miniature satellite that can be used for scientific research in space. It has a volume of one liter (10cm cube), and has a mass of no more than 1.33kg. 
