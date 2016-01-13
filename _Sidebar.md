@@ -4,6 +4,7 @@
     - [RF Testing and Documentation](https://github.com/wrh2/sputnik/wiki/RF-Testing-and-Documentation)
     - [PCB Schematic and Board Layout](https://github.com/wrh2/sputnik/wiki/Schematic)
     - [Programming toolchain](https://github.com/wrh2/sputnik/wiki/MKW01Z128-toolchain)
+    - [MKW01Z128 Caveats](https://github.com/wrh2/sputnik/wiki/MKW01Z128-Caveats)
 * Phase 0
     - [Project Proposal](https://github.com/wrh2/sputnik/wiki/Phase-0-Project-Proposal)
     - [Requirements](https://github.com/wrh2/sputnik/wiki/Phase-0-Requirements)
