@@ -12,3 +12,4 @@
     - [Project Schedule](https://github.com/wrh2/sputnik/wiki/Phase-0-Project-Schedule)
 * Phase 1
     - [Requirements](https://github.com/wrh2/sputnik/wiki/Phase-1-Requirements)
+    - [Project Schedule](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Schedule)
