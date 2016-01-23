@@ -1,7 +1,7 @@
 ### Design a C3 module for the CubeSat PSAS/OreSat project
 The Portland State Aerospace Society (PSAS) needs a command, control, and communications module for their CubeSat project. This module will be an essential piece of the infrastructure needed for a CubeSat. A breakout board for the core components of this module was produced in December of 2015. Continuing that design and creating an actual prototype C3 module is the focus of this project. The callsign for the module is [**Sputnik**](https://en.wikipedia.org/wiki/Sputnik_1).
 
-**The C3/Sputnik module will need to handle the following responsibilities:**
+**Sputnik will have the following responsibilities:**
 * Long distance RF communications to and from Low Earth Orbit (~400km)
 * Communicating with a payload that is housed within the CubeSat
 * Issue commands to this payload in order to control the CubeSat
