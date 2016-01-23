@@ -18,3 +18,7 @@ Aspects of this project include
 * Testing and verifying the device
 * Documentation
 * Adhering to the PSAS [open-source](https://en.wikipedia.org/wiki/Open_source) standard
+
+
+### High Level Diagram
+![Phase 1 High Level Diagram](https://github.com/wrh2/sputnik/blob/master/images/phase1/phase1_HL.png)
