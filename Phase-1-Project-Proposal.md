@@ -33,4 +33,12 @@ Building on this foundation, a group of ECE students should be able to complete 
 
 ### Concept
 
+#### Definitions
+
+A **CubeSat** is a miniature satellite that can be used for scientific research in space. It has a volume of one liter (10cm cube), and has a mass of no more than 1.33kg. 
+
+A **ground station** is a radio station located on earth that is designed for communication with spacecraft.
+
+#### High Level Diagram
+
 ![Phase 1 High Level Diagram](https://github.com/wrh2/sputnik/blob/master/images/phase1/phase1_HL.png)
