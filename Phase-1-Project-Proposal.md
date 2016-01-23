@@ -1,7 +1,7 @@
 # Design a C3 module for the CubeSat PSAS/OreSat project
 
 ### Intro
-The Portland State Aerospace Society (PSAS) needs a [command, control, and communications](https://en.wikipedia.org/wiki/Command_and_control#Derivative_terms) module for their CubeSat project. This module is an essential piece of the infrastructure needed for a CubeSat. Therefore, the focus of this project will be rapidly prototyping this module. The callsign for the module is [**Sputnik**](https://en.wikipedia.org/wiki/Sputnik_1).
+The Portland State Aerospace Society (PSAS) needs a [command, control, and communications](https://en.wikipedia.org/wiki/Command_and_control#Derivative_terms) module for their [CubeSat project](http://oresat.org/). This module is an essential piece of the infrastructure needed for a CubeSat. Therefore, the focus of this project will be rapidly prototyping this module. The callsign for the module is [**Sputnik**](https://en.wikipedia.org/wiki/Sputnik_1).
 
 **Sputnik will have the following responsibilities:**
 * Long distance RF communications to and from Low Earth Orbit (~400km)
