@@ -6,7 +6,7 @@ The Portland State Aerospace Society (PSAS) needs a command, control, and commun
 * Communicating with a payload that is housed within the CubeSat
 * Issue commands to this payload in order to control the CubeSat
 
-On top of fulfilling these duties, it will need to be able to deal with a temperature range of -25C to 40C and radiation events that could cause components to [latch up](https://en.wikipedia.org/wiki/Latch-up).
+On top of fulfilling these duties, it will need to be able to deal with a temperature range of -25C to 40C and radiation events that could cause components to [latch up](https://en.wikipedia.org/wiki/Latch-up). It will have to have a way for dealing with these events such as rebooting the entire module and/or [fault-tolerance](https://en.wikipedia.org/wiki/Fault_tolerance).
 
 Building on the foundation that was formed in Fall of 2015, a group of ECE students should be able to complete a prototype that can be used for a balloon test by June 2016. The project should be scoped for no more than 16 weeks.
 
