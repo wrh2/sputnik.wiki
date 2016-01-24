@@ -1,6 +1,11 @@
 # Design a C3 module for the CubeSat PSAS/OreSat project
 
-### Intro
+**Table of Contents***
+* [Introduction](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#Introduction)
+    - [Definitions](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#Definitions)
+    - [Description](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#Description)
+
+### Introduction
 
 #### Definitions
 
