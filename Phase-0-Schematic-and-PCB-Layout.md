@@ -1,9 +1,9 @@
 # Phase 0 Schematic & Board Layout
 
 **Table of Contents**
-* [Background info]
-* [Images](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#introduction)
-    - [Schematic](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#definitions)
+* [Background info](https://github.com/wrh2/sputnik/wiki/Phase-0-Schematic-and-PCB-Layout#background-info)
+* [Images](https://github.com/wrh2/sputnik/wiki/Phase-0-Schematic-and-PCB-Layout#images)
+    - [Schematic](https://github.com/wrh2/sputnik/wiki/Phase-0-Schematic-and-PCB-Layout#schematic)
     - [Layout](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#description)
     - [OshPark PCB Preview]
 * [EagleCAD Files]
