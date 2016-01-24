@@ -2,9 +2,9 @@
 
 **Table of Contents**
 * [Background](https://github.com/wrh2/sputnik/wiki/Phase-1-Requirements#background)
-* [Requirements](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#requirements)
-* [Deliverables](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#deliverables)
-* [Documents](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#documents)
+* [Requirements](https://github.com/wrh2/sputnik/wiki/Phase-1-Requirements#requirements)
+* [Deliverables](https://github.com/wrh2/sputnik/wiki/Phase-1-Requirements#deliverables)
+* [Documents](https://github.com/wrh2/sputnik/wiki/Phase-1-Requirements#documents)
 
 ### Background
 &nbsp;&nbsp;&nbsp;&nbsp;The second phase of development involves further developing the hardware for the device module and making it space ready.
