@@ -1,4 +1,5 @@
-<p align="Left"><b>Table of Contents</b></p>
+**Table of Contents**
+
 * [Home] (https://github.com/wrh2/sputnik/wiki)
 * General
     - [Programming toolchain](https://github.com/wrh2/sputnik/wiki/MKW01Z128-toolchain)
