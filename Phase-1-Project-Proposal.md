@@ -53,13 +53,13 @@ Building on this foundation, a group of ECE students should be able to complete 
 
 ![Phase 1 High Level Diagram](https://github.com/wrh2/sputnik/blob/master/images/phase1/phase1_HL.png)
 
-At the heart of the module is the **KW0x** and the **Radio Infrastructure**. This is the communications pipeline. The **KW0x** will need support circuitry similar to that in the breakout board. It is connected to the **System Controller** and **Payload** via [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter).
+At the heart of Sputnik is the **KW0x** and the **Radio Infrastructure**. This is the communications pipeline. The **KW0x** will need support circuitry similar to that in the breakout board. It is connected to the **System Controller** and **Payload** via [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter).
 
 The **Radio Infrastructure** will consist of a [bandpass filter](https://en.wikipedia.org/wiki/Band-pass_filter), AC blocking network, a [Low-Noise Amplifier](https://en.wikipedia.org/wiki/Low-noise_amplifier), and a [Power Amplifier](https://en.wikipedia.org/wiki/RF_power_amplifier). It will be expecting a 50ohm [impedance](https://en.wikipedia.org/wiki/Electrical_impedance) for its load (the antenna) which is not within the scope of this project. It will need to be capable of producing 1 Watt of power for long distance communication.
 
 The **Payload** is its own separate module that is not within the scope of this project. What it contains is undetermined but it can be assumed that it will consist of other electronic modules capable of UART communication.
 
-The **System Controller** is likely to be another microcontroller that is [rad-hard](https://en.wikipedia.org/wiki/Radiation_hardening). It is the lifeline of the module. It will be responsible for detecting the first sign of trouble and rebooting the system. It is also connected to the **Power Management System** via [I2C](https://en.wikipedia.org/wiki/I%C2%B2C). Provisions will need to be made to ensure that the controller is given a little bit of charge during a reboot cycle so that it can maintain control.
+The **System Controller** is likely to be another microcontroller that is [rad-hard](https://en.wikipedia.org/wiki/Radiation_hardening). It is the lifeline of Sputnik. It will be responsible for detecting the first sign of trouble and rebooting the module. It is also connected to the **Power Management System** via [I2C](https://en.wikipedia.org/wiki/I%C2%B2C). Provisions will need to be made to ensure that the controller is given a little bit of charge during a reboot cycle so that it can maintain control.
 
 The entire architecture will have to run off of a 4 cell Li-Po battery that is connected to the **Power Management System**. The **Power Management System** will take input power from 6 [photovoltaic cells](https://en.wikipedia.org/wiki/Solar_cell). It will use this input power to charge the battery and power the module when possible. When there is no input power, the module will run off the battery.
 
