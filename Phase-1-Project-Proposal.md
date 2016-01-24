@@ -73,6 +73,8 @@ The entire architecture will have to run off of a 4 cell Li-Po battery that is c
 
 ### Timeline
 
+The timeline is currently pending...
+
 
 Title                     | Description           | Start | Finish | Est. Time Needed | 
 ------------------------- | --------------------- | ----- | ------ | ---------------- |
