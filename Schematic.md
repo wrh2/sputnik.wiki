@@ -18,4 +18,4 @@
 
 <b>EagleCAD Files</b>
 
-[Click here](https://github.com/wrh2/sputnik/tree/master/eagle)
+[Click here](https://github.com/wrh2/sputnik/tree/master/Phase0/eagle)
