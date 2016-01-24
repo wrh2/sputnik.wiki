@@ -6,4 +6,4 @@
 
 ##### Files
 
-[Click here](https://github.com/wrh2/sputnik/tree/master/BOM)
+[Click here](https://github.com/wrh2/sputnik/tree/master/Phase0/BOM)
