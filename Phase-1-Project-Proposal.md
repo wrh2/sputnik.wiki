@@ -45,7 +45,7 @@ The breakout board (pictured below) that was designed for this microcontroller w
 
 ![The KW0x breakout board](https://pbs.twimg.com/media/CUsamoCUYAETojI.jpg)
 
-Significant software tools and firmware were also setup for the microcontroller. This includes an openOCD config, [Makefile](https://en.wikipedia.org/wiki/Makefile), header file containing all the register addresses, some basic blink an LED caliber code, and a SPI driver.
+Significant software tools and firmware were also setup for the microcontroller. This includes an [OpenOCD](openocd.org) config, [Makefile](https://en.wikipedia.org/wiki/Makefile), header file containing all the register addresses, some basic blink an LED caliber code, and a SPI driver.
 
 Building on this foundation, a group of ECE students should be able to complete a Sputnik prototype that can be used for a balloon test by June 2016. The project should be scoped for no more than 16 weeks.
 
