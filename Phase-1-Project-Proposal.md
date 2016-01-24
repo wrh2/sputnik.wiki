@@ -1,6 +1,24 @@
 # Design a C3 module for the CubeSat PSAS/OreSat project
 
 ### Intro
+
+#### Definitions
+
+A **CubeSat** is a miniature satellite that can be used for scientific research in space. It has a volume of one liter (10cm cube), and has a mass of no more than 1.33kg. 
+
+A **ground station** is a radio station located on earth that is designed for communication with spacecraft.
+
+**C3** stands for Command, Control, and Communications. They are defined as follows:
+* **Command**
+    - The exercise of authority based upon certain knowledge to attain an objective.
+* **Control**
+    - The process of verifying and correcting activity such that the objective or goal of command is accomplished.
+* **Communications**
+    - Ability to exercise the necessary liaison to exercise effective command between tactical or strategic units to command.
+
+
+#### Description
+
 The Portland State Aerospace Society (PSAS) needs a [command, control, and communications](https://en.wikipedia.org/wiki/Command_and_control#Derivative_terms) module for their [CubeSat project](http://oresat.org/). This module is an essential piece of the infrastructure needed for a CubeSat. Therefore, the focus of this project will be rapidly prototyping this module. The callsign for the module is [**Sputnik**](https://en.wikipedia.org/wiki/Sputnik_1).
 
 **Sputnik will have the following responsibilities:**
@@ -33,12 +51,18 @@ Building on this foundation, a group of ECE students should be able to complete 
 
 ### Concept
 
-#### Definitions
-
-A **CubeSat** is a miniature satellite that can be used for scientific research in space. It has a volume of one liter (10cm cube), and has a mass of no more than 1.33kg. 
-
-A **ground station** is a radio station located on earth that is designed for communication with spacecraft.
-
-#### High Level Diagram
-
 ![Phase 1 High Level Diagram](https://github.com/wrh2/sputnik/blob/master/images/phase1/phase1_HL.png)
+
+At the heart of the module is the **KW0x** and the **Radio Infrastructure**. This is the communications pipeline. The **KW0x** will need support circuitry similar to that in the breakout board. It is connected to the **System Controller** and **Payload** via [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter).
+
+The **Radio Infrastructure** will consist of a [bandpass filter](https://en.wikipedia.org/wiki/Band-pass_filter), AC blocking network, a [Low-Noise Amplifier](https://en.wikipedia.org/wiki/Low-noise_amplifier), and a [Power Amplifier](https://en.wikipedia.org/wiki/RF_power_amplifier). It will be expecting a 50ohm [impedance](https://en.wikipedia.org/wiki/Electrical_impedance) for its load (the antenna) which is not within the scope of this project. It will need to be capable of producing 1 Watt of power for long distance communication.
+
+The **Payload** is its own separate module that is not within the scope of this project. What it contains is undetermined but it can be assumed that it will consist of other electronic modules capable of UART communication.
+
+The **System Controller** is likely to be another microcontroller that is [rad-hard](https://en.wikipedia.org/wiki/Radiation_hardening). It is the lifeline of the module. It will be responsible for detecting the first sign of trouble and rebooting the system. It is also connected to the **Power Management System** via [I2C](https://en.wikipedia.org/wiki/I%C2%B2C). Provisions will need to be made to ensure that the controller is given a little bit of charge during a reboot cycle so that it can maintain control.
+
+The entire architecture will have to run off of a 4 cell Li-Po battery that is connected to the **Power Management System**. The **Power Management System** will take input power from 6 [photovoltaic cells](https://en.wikipedia.org/wiki/Solar_cell). It will use this input power to charge the battery and power the module when possible. When there is no input power, the module will run off the battery.
+
+### Timeline
+
+**TDB**
