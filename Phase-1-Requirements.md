@@ -81,6 +81,6 @@ This phase of development is underway as of January 4, 2016. Below are the curre
     - Power system charges batteries from external input
 
 ### Documents
-[Requirements Document (PDF format)](https://github.com/wrh2/sputnik/tree/master/requirements/sputnik_product_development_specification.pdf)
+[Requirements Document (PDF format)](https://github.com/wrh2/sputnik/blob/master/Phase1/requirements/sputnik_product_development_specification.pdf)
 
-[Requirements Document (LaTex Source)](https://github.com/wrh2/sputnik/tree/master/requirements/sputnik_product_development_specification.tex)
+[Requirements Document (LaTex Source)](https://github.com/wrh2/sputnik/blob/master/Phase1/requirements/sputnik_product_development_specification.tex)
