@@ -39,6 +39,6 @@
 * Comply with Federal Aviation Administration (FAA) regulatory requirements
 
 #####Phase 0 Documents
-[Requirements Document (PDF format)](https://github.com/wrh2/sputnik/tree/master/requirements/product_development_specification.pdf)
+[Requirements Document (PDF format)](https://github.com/wrh2/sputnik/blob/master/Phase0/requirements/product_development_specification.pdf)
 
-[Requirements Document (LaTex Source)](https://github.com/wrh2/sputnik/tree/master/requirements/product_development_specification.tex)
+[Requirements Document (LaTex Source)](https://github.com/wrh2/sputnik/blob/master/Phase0/requirements/product_development_specification.tex)
