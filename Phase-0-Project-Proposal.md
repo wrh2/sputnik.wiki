@@ -2,7 +2,7 @@
 
 **Table of Contents**
 * [Introduction](https://github.com/wrh2/sputnik/wiki/Phase-0-Project-Proposal#introduction)
-    - [Some basics](https://github.com/wrh2/sputnik/wiki/Phase-0-Project-Proposal#some%20basics)
+    - [Some basics](https://github.com/wrh2/sputnik/wiki/Phase-0-Project-Proposal#some-basics)
     - [Background](https://github.com/wrh2/sputnik/wiki/Phase-0-Project-Proposal#background)
 
 ### Introduction
