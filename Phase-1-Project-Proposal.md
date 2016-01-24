@@ -73,4 +73,11 @@ The entire architecture will have to run off of a 4 cell Li-Po battery that is c
 
 ### Timeline
 
-**TDB**
+
+Title                     | Description           | Start | Finish | Est. Time Needed | 
+------------------------- | --------------------- | ----- | ------ | ---------------- |
+Project Planning          | TBD                   | TBD   | TBD    | TBD              |
+Hardware development      | TBD                   | TBD   | TBD    | TBD              |
+Firmware development      | TBD                   | TBD   | TBD    | TBD              |
+Device assembly & testing | TBD                   | TBD   | TBD    | TBD              |
+Completed Prototype       | TBD                   | TBD   | TBD    | TBD              |
