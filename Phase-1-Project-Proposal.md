@@ -4,6 +4,9 @@
 * [Introduction](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#introduction)
     - [Definitions](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#definitions)
     - [Description](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#description)
+* [Background](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#background)
+* [Concept](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#concept)
+* [Timeline](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#timeline)
 
 ### Introduction
 
