@@ -7,7 +7,7 @@
 * [Documents](https://github.com/wrh2/sputnik/wiki/Phase-1-Requirements#documents)
 
 ### Background
-&nbsp;&nbsp;&nbsp;&nbsp;The second phase of development involves further developing the hardware for the device module and making it space ready.
+The second phase of development involves further developing the hardware for the device module and making it space ready.
 
 This phase of development is underway as of January 4, 2016. Below are the current requirements for the project which is now going by the callsign Sputnik. This name has been chosen based on conceptual simularity to the Russian [Sputnik-1](https://en.wikipedia.org/wiki/Sputnik_1).
 
