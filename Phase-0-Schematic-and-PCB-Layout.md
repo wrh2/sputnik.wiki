@@ -15,7 +15,7 @@ This page contains images and information on the Phase 0 development of hardware
 ### Images 
 * **Schematic**
     - [Schematic of breakout board for C3 V1](https://github.com/wrh2/sputnik/blob/master/eagle/psas_c3_sch.png)
-    - [Schematic of breakout board for C3 V2](https://github.com/wrh2/sputnik/blob/master/eagle/psas_c3_sch_v2.png)
+    - [Schematic of breakout board for C3 V2](https://github.com/wrh2/sputnik/blob/master/Phase0/eagle/psas_c3_sch_v2.png?raw=true)
 * **Layout**
     - [Layout of C3 V1](https://lh6.googleusercontent.com/-GUi5CSe9oKE/VkPmzt_j4kI/AAAAAAAAArM/yIW5NOfzUGY/w512-h343-no/2015-11-11.png)
     - [Layout of C3 V2](http://i.imgur.com/gnHRuKK.png)
