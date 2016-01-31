@@ -21,9 +21,9 @@ This page contains images and information on the Phase 0 development of hardware
     - [Layout of C3 V2](http://i.imgur.com/gnHRuKK.png)
     - [OshPark PCB Preview](https://lh3.googleusercontent.com/-Rna-7XfiBtc/Vko9U9VvrBI/AAAAAAAAAsc/E8OhUnOTdfM/s500/2015-11-16.png)
 
-### EagleCAD Files
-* [**Schematic**]()
-* [**Board Layout**]()
+### EagleCAD Files (RAW)
+* [**Schematic**](https://raw.githubusercontent.com/wrh2/sputnik/master/Phase0/eagle/psas_c3_team05.sch)
+* [**Board Layout**](https://raw.githubusercontent.com/wrh2/sputnik/master/Phase0/eagle/psas_c3_team05.brd)
 
 ### Issues
 1. Footprint for crystal is wrong, needs to be for 32MHz
