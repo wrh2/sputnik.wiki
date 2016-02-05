@@ -7,6 +7,7 @@
 * [Background](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#background)
 * [Concept](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#concept)
 * [Timeline](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#timeline)
+* [Deliverables](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal#deliverables)
 
 ### Introduction
 
@@ -73,13 +74,36 @@ The entire architecture will have to run off of a 4 cell Li-Po battery that is c
 
 ### Timeline
 
-The timeline is currently pending...
+Below is a table of time estimates for each aspect of the project. Some of these aspects can be done concurrently such as Hardware development and Firmware development. The sum of each aspect comes out to 20 weeks which is the maximum time allowed for an PSU ECE Capstone project since they transpire over two academic terms. However, since some aspects can be done in parallel, 20 weeks would be a worst case scenario.
 
+Title                     | Description                                   | Est. Time Needed | 
+------------------------- | --------------------------------------------- | ---------------- |
+Project Planning          | Research, Project proposal, requirements      | 4 weeks          |
+Hardware development      | System level design, schematics, board layout | 8 weeks          |
+Firmware development      | Radio driver, UART, SPI, system controller    | 5 weeks          |
+Device assembly & testing | Assembly, Validation & verification           | 2 weeks          |
+Completed Prototype       | Presentation, demo, and delivery              | 1 weeks          |
 
-Title                     | Description           | Start | Finish | Est. Time Needed | 
-------------------------- | --------------------- | ----- | ------ | ---------------- |
-Project Planning          | TBD                   | TBD   | TBD    | TBD              |
-Hardware development      | TBD                   | TBD   | TBD    | TBD              |
-Firmware development      | TBD                   | TBD   | TBD    | TBD              |
-Device assembly & testing | TBD                   | TBD   | TBD    | TBD              |
-Completed Prototype       | TBD                   | TBD   | TBD    | TBD              |
+### Deliverables
+
+This section outlines what needs to be delivered to PSAS upon project completion.
+
+* **Hardware**
+    - 2 working Sputnik boards
+    - 1 running Sputnik demo (not flight) code
+    - 1 running UART to Sputnik radio adapter for test/debug
+    - 1 working test setup
+* **Firmware**
+    - Basic Sputnik functionality for KW0x microcontroller
+    - Drivers
+        - Timers and Interrupts
+        - SPI
+        - UART
+        - Radio
+    - System Controller
+        - Simple monitoring of power system
+        - Simple watchdog system to turn on and off other system blocks
+* **System Level**
+    - Radio works, demonstrated over 10 km
+    - System controller can turn other blocks on and off
+    - Power system charges batteries from external input
