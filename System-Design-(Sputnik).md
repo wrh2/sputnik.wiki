@@ -1,3 +1,3 @@
-![](http://i.imgur.com/SogO8cs.png)
+![](http://i.imgur.com/TGV7WpP.png)
 
 Above is the low-level system design for the C3 board. (Work in progress).
