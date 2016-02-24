@@ -69,7 +69,7 @@ The **Payload** is its own separate module that is not within the scope of this 
 
 The **System Controller** is likely to be another microcontroller that is [rad-hard](https://en.wikipedia.org/wiki/Radiation_hardening). It is the lifeline of Sputnik. It will be responsible for detecting the first sign of trouble and rebooting the module. It is also connected to the **Power Management System** via [I2C](https://en.wikipedia.org/wiki/I%C2%B2C). Provisions will need to be made to ensure that the controller is given a little bit of charge during a reboot cycle so that it can maintain control.
 
-The entire architecture will have to run off of a 4 cell Li-Po battery that is connected to the **Power Management System**. The **Power Management System** will take input power from 6 [photovoltaic cells](https://en.wikipedia.org/wiki/Solar_cell). It will use this input power to charge the battery and power the module when possible. When there is no input power, the module will run off the battery.
+The entire architecture will have to run off of a single cell Li-Po battery pack that is connected to the **Power Management System**. The **Power Management System** will take input power from 6 [photovoltaic cells](https://en.wikipedia.org/wiki/Solar_cell). It will use this input power to charge the battery and power the module when possible. When there is no input power, the module will run off the battery.
 
 ### Timeline
 
@@ -87,22 +87,19 @@ Completed Prototype       | Presentation, demo, and delivery              | 1 we
 
 This section outlines what needs to be delivered to PSAS upon project completion.
 
-* **Hardware**
-    - 2 working Sputnik boards
-    - 1 running Sputnik demo (not flight) code
-    - 1 running UART to Sputnik radio adapter for test/debug
-    - 1 working test setup
-* **Firmware**
-    - Basic Sputnik functionality for KW0x microcontroller
-    - Drivers
-        - Timers and Interrupts
-        - SPI
-        - UART
-        - Radio
-    - System Controller
-        - Simple monitoring of power system
-        - Simple watchdog system to turn on and off other system blocks
-* **System Level**
-    - Radio works, demonstrated over 10 km
-    - System controller can turn other blocks on and off
-    - Power system charges batteries from external input
+- **Hardware**
+   - 2 fully working Sputnik boards in the CubeSat 0 form factor (determined by PSAS)
+   - UART to Sputnik radio adapter for test/debug
+- **Firmware**
+   - Basic Sputnik functionality for KW0x microcontroller
+   - Drivers
+      - Timers and Interrupts
+      - SPI
+      - UART
+      - Radio demonstrating 9600 bps bi-directional communication using GFSK
+   - System Controller
+      - Simple demonstration of monitoring of power system
+      - Simple demonstration of watchdog system to turn on and off other system blocks
+- **System Level**
+   - Radio works: 9600 bps bi-directional communication demonstrated over 10 km
+   - System controller can turn other blocks on and off
