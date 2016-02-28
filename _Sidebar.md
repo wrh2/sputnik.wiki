@@ -15,4 +15,3 @@
     - [Project Proposal](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal)
     - [Requirements](https://github.com/wrh2/sputnik/wiki/Phase-1-Requirements)
     - [Project Schedule](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Schedule)
-    - [System Design](https://github.com/wrh2/sputnik/wiki/System-Design-(Sputnik))
