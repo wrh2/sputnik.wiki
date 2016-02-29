@@ -59,8 +59,6 @@ The project should be scoped for no more than 16 weeks.
 
 ### Concept
 
-![Phase 1 High Level Diagram](https://github.com/wrh2/sputnik/blob/master/images/phase1/phase1_HL.png)  
-
 ![Phase 1 Low Level Diagram](http://i.imgur.com/LNKEclE.png)
 
 At the heart of Sputnik is the **KW0x** and the **Radio Infrastructure**. This is the communications pipeline. The **KW0x** will need support circuitry similar to that in the breakout board. It is connected to the **System Controller** and **Payload** via [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter).
