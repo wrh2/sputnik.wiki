@@ -63,13 +63,13 @@ The project should be scoped for no more than 16 weeks.
 
 The Sputnik module is split up in two separate submodules: the radio transceiver module and control module. It is connected to two other important modules within the CubeSat: the payload module and power module. 
 
-At the heart of Sputnik is the **Radio transceiver** contains the KW0x and a radio infrastructure. This is the communications pipeline. It is connected to the **Control Module** and **Payload** via [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter).
+At the heart of Sputnik is the **Radio transceiver** which contains the KW0x and a radio infrastructure. This is the communications pipeline. It is connected to the **Control Module** via [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver/transmitter).
 
 The radio infrastructure in this submodule will consist of a [bandpass filter](https://en.wikipedia.org/wiki/Band-pass_filter), AC blocking network, a [Low-Noise Amplifier](https://en.wikipedia.org/wiki/Low-noise_amplifier), and a [Power Amplifier](https://en.wikipedia.org/wiki/RF_power_amplifier). It will be expecting a 50ohm [impedance](https://en.wikipedia.org/wiki/Electrical_impedance) for its load (the antenna) which is not within the scope of this project. It will need to be capable of producing 1 Watt of power for long distance communication.
 
 The **Payload** is its own separate module that is not within the scope of this project. What it contains is undetermined but it can be assumed that it will consist of other electronic modules capable of UART communication.
 
-The **Control Module** is another microcontroller that is [rad-hard](https://en.wikipedia.org/wiki/Radiation_hardening). It is the lifeline of Sputnik. It will be responsible for detecting the first sign of trouble and rebooting the module. It is also connected to the **Power module** via [I2C](https://en.wikipedia.org/wiki/I%C2%B2C). Provisions will need to be made to ensure that the microcontroller is given a little bit of charge during a reboot cycle so that it can maintain control.
+The **Control Module** is another microcontroller that is [rad-hard](https://en.wikipedia.org/wiki/Radiation_hardening). It is the lifeline of Sputnik. It will be responsible for detecting the first sign of trouble and rebooting the module. It is also connected to the **Power module** via [I2C](https://en.wikipedia.org/wiki/I%C2%B2C) and to the **Payload** via UART. Provisions will need to be made to ensure that the microcontroller is given a little bit of charge during a reboot cycle so that it can maintain control.
 
 The entire architecture will have to run off of a single cell Li-Po battery pack that is connected to the **Power module**. The **Power Management System** will take input power from 6 [photovoltaic cells](https://en.wikipedia.org/wiki/Solar_cell). It will use this input power to charge the battery and power the module when possible. When there is no input power, the module will run off the battery.
 
