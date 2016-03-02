@@ -69,7 +69,7 @@ The radio infrastructure in this submodule will consist of a [bandpass filter](h
 
 The **Payload** is its own separate module that is not within the scope of this project. What it contains is undetermined but it can be assumed that it will consist of other electronic modules capable of UART communication.
 
-The **Control Module** is another microcontroller that is [rad-hard](https://en.wikipedia.org/wiki/Radiation_hardening). It is the lifeline of Sputnik. It will be responsible for detecting the first sign of trouble and rebooting the module. It is also connected to the **Power module** via [I2C](https://en.wikipedia.org/wiki/I%C2%B2C) and to the **Payload** via UART. Provisions will need to be made to ensure that the microcontroller is given a little bit of charge during a reboot cycle so that it can maintain control.
+The **Control Module** is composed entirely of [rad-hard](https://en.wikipedia.org/wiki/Radiation_hardening) parts. It is the lifeline of Sputnik. It will be responsible for detecting the first sign of trouble and rebooting the module. It is also connected to the **Power module** via [I2C](https://en.wikipedia.org/wiki/I%C2%B2C) and to the **Payload** via UART. Provisions will need to be made to ensure that the microcontroller is given a little bit of charge during a reboot cycle so that it can maintain control.
 
 The entire architecture will have to run off of a single cell Li-Po battery pack that is connected to the **Power module**. The **Power Management System** will take input power from 6 [photovoltaic cells](https://en.wikipedia.org/wiki/Solar_cell). It will use this input power to charge the battery and power the module when possible. When there is no input power, the module will run off the battery.
 
