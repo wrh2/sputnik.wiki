@@ -9,7 +9,7 @@
 ### Background
 The second phase of development involves further developing the hardware for the device module and making it space ready.
 
-This phase of development is underway as of January 4, 2016. Below are the current requirements for the project which is now going by the callsign Sputnik. This name has been chosen based on conceptual simularity to the Russian [Sputnik-1](https://en.wikipedia.org/wiki/Sputnik_1).
+This phase of development is underway as of January 4, 2016. Below are the current requirements for the project which is now going by the code name "Sputnik". This name has been chosen based on the similarity to the Russian [Sputnik-1](https://en.wikipedia.org/wiki/Sputnik_1) to be a simple, reliable space system..
 
 ### Requirements
 * **Must** 
@@ -17,7 +17,6 @@ This phase of development is underway as of January 4, 2016. Below are the curre
         - Be able to operate in an Industrial Operating Temperature Range (−40°C to 80°C)
         - Be able to operate in a near-perfect vacuum
         - Handle 15g in the "Z" axis
-        - Vibration TBD
     - Communication block ("radio")
         - Operate in the 70 cm band (436 to 438 MHz)
             - Use IARU specified frequency for RF comms and make appropriate changes if necessary
@@ -56,29 +55,24 @@ This phase of development is underway as of January 4, 2016. Below are the curre
     - Environment
         - Operate in Military Operating Temperature Range (-55°C to 125°C)
 
-
-
 
 ### Deliverables
-* **Hardware**
-    - 2 working Sputnik boards
-    - 1 running Sputnik demo (not flight) code
-    - 1 running UART to Sputnik radio adapter for test/debug
-    - 1 working test setup
-* **Firmware**
-    - Basic Sputnik functionality for KW0x microcontroller
-    - Drivers
-        - Timers and Interrupts
-        - SPI
-        - UART
-        - Radio
-    - System Controller
-        - Simple monitoring of power system
-        - Simple watchdog system to turn on and off other system blocks
-* **System Level**
-    - Radio works, demonstrated over 10 km
-    - System controller can turn other blocks on and off
-    - Power system charges batteries from external input
+- **Hardware**
+   - 2 fully working Sputnik boards in the CubeSat 0 form factor (determined by PSAS)
+   - UART to Sputnik radio adapter for test/debug
+- **Firmware**
+   - Basic Sputnik functionality for KW0x microcontroller
+   - Drivers
+      - Timers and Interrupts
+      - SPI
+      - UART
+      - Radio demonstrating 600 kbps bi-directional communication using GFSK
+   - System Controller
+      - Simple demonstration of monitoring of power system
+      - Simple demonstration of watchdog system to turn on and off other system blocks
+- **System Level**
+   - Radio works: 600 kbps bi-directional communication demonstrated over 10 km
+   - System controller can turn other blocks on and off
 
 ### Documents
 [Requirements Document (PDF format)](https://github.com/wrh2/sputnik/blob/master/Phase1/requirements/sputnik_product_development_specification.pdf)
