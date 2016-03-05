@@ -45,6 +45,8 @@ No authorities or witnesses outside of the group will be required to be present 
 
 #### Design Documentation
 
+![Phase 1 Low Level Diagram](http://i.imgur.com/LNKEclE.png)
+
 The Sputnik Capstone project is composed of two separate modules: The radio module and the control module. The radio module is home to the microcontroller with integrated radio transceiver (kwox), while the control module is designed to eventually house a radiation hardened watchdog controller that will help reboot the system after debilitating radiation events. For this project, the radiation-hardened components of the control module will be replaced with off-the shelf components to help reduce cost.
 
 
