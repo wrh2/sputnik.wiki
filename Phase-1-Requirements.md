@@ -66,12 +66,12 @@ This phase of development is underway as of January 4, 2016. Below are the curre
       - Timers and Interrupts
       - SPI
       - UART
-      - Radio demonstrating 600 kbps bi-directional communication using GFSK
+      - Radio (600 kbps bi-directional communication using GFSK)
    - System Controller
       - Simple demonstration of monitoring of power system
       - Simple demonstration of watchdog system to turn on and off other system blocks
 - **System Level**
-   - Radio works: 600 kbps bi-directional communication demonstrated over 10 km
+   - Radio works: 600 kbps bi-directional communication, using GFSK demonstrated over 10 km
    - System controller can turn other blocks on and off
 
 ### Documents
