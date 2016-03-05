@@ -76,7 +76,7 @@ The testing setup will be discussed for each case along with any necessary calib
 #### 10km Radio Communication Test
 
 The radio is fundamental to the functionality of the Sputnik project. It provides the communication channel that will link the satellite to the ground station. Eventually, the radio will need to receive and transmit data over a distance of approximately 400km; however, for this project, a transmission distance of 10km is required.
-The purpose of this test is to confirm that the radio is capable of 10km transmission and reception. This test will be performed from one radio board to another and the test givers will verify the distance covered during the test by collection GPS location data. The test locations will be predetermined based on both convenience and also where the least restricted signal propagation path will occur.
+The purpose of this test is to confirm that the radio is capable of 10km transmission and reception. This test will be performed from one radio board to another and the testers will verify the distance covered during the test by collection GPS location data. The test locations will be predetermined based on both convenience and also where the least restricted signal propagation path will occur.
 
                           |                              |
 ------------------------- | ---------------------------- |
