@@ -78,12 +78,70 @@ The testing setup will be discussed for each case along with any necessary calib
 The radio is fundamental to the functionality of the Sputnik project. It provides the communication channel that will link the satellite to the ground station. Eventually, the radio will need to receive and transmit data over a distance of approximately 400km; however, for this project, a transmission distance of 10km is required.
 The purpose of this test is to confirm that the radio is capable of 10km transmission and reception. This test will be performed from one radio board to another and the test givers will verify the distance covered during the test by collection GPS location data. The test locations will be predetermined based on both convenience and also where the least restricted signal propagation path will occur.
 
+                          |                              |
+------------------------- | ---------------------------- |
+Test Case Name            | 10km Radio Communication     |
+Test ID#                  | 10k_1.00                     |
+Test Writer               | Shan Quinney                 | 
+Description               | The purpose of this test is to ensure that the radio is capable of transmitting and receiving data at this distance. |
+Tester Information        |    |
+Name of Tester            |    |
+Time/Date                 |    |
+Hardware Version          |  Sputnik radio board version 1.00  |
+Setup                     | Determine location A and location B, where there is a minimal distance of 10km between points A and B. Have at least one team member located at location A and at least one other team member located at location B. Each location will have a Sputnik radio board with sufficient power supply. Each location will also have a method to verify GPS and time (cell phone).   |
+
+Step | Action | Expected Result | Pass/Fail | Comments |
+---- | ------ | --------------- | --------- | -------- |
+1 | Radio at location A is made to transmit data. | Team member at location B confirms receiving data transmitted from location A.  |  |  |
+2 | Radio at location B sends confirmation signal. | Team member at location A confirms receiving data from radio at location B.  |  |  |
+
+**Overall Test Result:**
+
 #### System controller Test
 
 The system controller is the guardian of the system. It is present to ensure that the system is functioning correctly and that if any unintended event causes component latch-up or system errors, the system can be cycled or rebooted to return stability. This control system is the other half of the project. Eventually, this system will consist of a radiation hardened microcontroller (ATMegaS128) with supporting radiation hardened LDO. For the purpose of prototyping, the controller is a standard, off-the-shelf ATMega128 chip.
 
 To test the control system, a method to simulate a latch-up event will be used to trigger the watchdog into action. Outlined is the kwox lock-up test. In this test, the crystal on the kwox will be shorted to cause an error in the radio system. The ATMega should sense that the radio is no longer functioning properly and trigger the reset line on the kwox to initiate a reboot.
 
+                          |                              |
+------------------------- | ---------------------------- |
+Test Case Name            | System Controller Test       |
+Test ID#                  | ATM_1.00                     |
+Test Writer               | Shan Quinney                 | 
+Description               | The purpose of this test is to demonstrate the effectiveness of the watchdog to restart key system functionality after radiation events. |
+Tester Information        |    |
+Name of Tester            |    |
+Time/Date                 |    |
+Hardware Version          |  Board Rev.1, Filter Rev.1, Wire antenna  |
+Setup                     |    |
+
+Step | Action | Expected Result | Pass/Fail | Comments |
+---- | ------ | --------------- | --------- | -------- |
+1 | Use a metal tool to cause a short across the crystal | The kwox will loose the signal from the crystal.  |  |  |
+2 | Probe the UART line between the controller and the kwox to determine that the life line signal is lost | The UART line will be free of any signal between the kwox and the controller.  |  |  |
+3 | Monitor the controller to ensure that the reset line on the kwox has been activated | The reset line on the kwox will be activated in an effort to reboot the device.  |  |  |
+
+**Overall Test Result:**
+
 #### Command test
 
 Send command to module, blink an LED or toggle GPIO pin
+
+                          |                              |
+------------------------- | ---------------------------- |
+Test Case Name            | Command Test                 |
+Test ID#                  | CMD_1.00                     |
+Test Writer               | Will Harrington              | 
+Description               | The purpose of this test is to demonstrate the effectiveness of the system controller to execute commands |
+Tester Information        |    |
+Name of Tester            |    |
+Time/Date                 |    |
+Hardware Version          |    |
+Setup                     |    |
+
+Step | Action | Expected Result | Pass/Fail | Comments |
+---- | ------ | --------------- | --------- | -------- |
+1 | Send command | Successful send  |  |  |
+2 | Observe LED on prototype | LED lights up  |  |  |
+
+**Overall Test Result:**
