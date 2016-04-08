@@ -30,9 +30,6 @@ This phase of development is underway as of January 4, 2016. Below are the curre
             - Voltage
             - Current
             - Charge (Coulombs)
-        - Charge the energy storage using input from energy harvesting system
-    - Energy harvesting
-        - Handle 6 photovoltaic panel inputs
     - Energy Switching/Control
         - Be able to seamlessly switch energy sources to the load
     - System controller ("Controller")
