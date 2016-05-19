@@ -14,9 +14,7 @@ This phase of development is underway as of January 4, 2016. Below are the curre
 ### Requirements
 * **Must** 
     - Environment
-        - Be able to operate in an Industrial Operating Temperature Range (−40°C to 80°C)
-        - Be able to operate in a near-perfect vacuum
-        - Handle 15g in the "Z" axis
+        - Use parts rated in an Industrial Operating Temperature Range (−40°C to 80°C)
     - Communication block ("radio")
         - Operate in the 70 cm band (436 to 438 MHz)
             - Use IARU specified frequency for RF comms and make appropriate changes if necessary
@@ -46,6 +44,8 @@ This phase of development is underway as of January 4, 2016. Below are the curre
         - Use as many COTS (Commercial Off The Shelf) parts as possible
     - Environment
         - Operate in the Automotive Operating Temperature Range (−40°C to 125°C)
+        - Be able to operate in a near-perfect vacuum
+        - Handle 15g in the "Z" axis
     - Communication block (“radio”)
         - Use a frequency of 436.5 MHz for RF communication
 * **May** 	
