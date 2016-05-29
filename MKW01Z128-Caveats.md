@@ -12,5 +12,3 @@ The MKW01Z128 is the microcontroller that is currently being used for the C3/Spu
         * Only need to write firmware for the microcontroller!
 
 One would assume that by integrated that the manufacturer meant that they have somehow incorporated the transceiver into the microcontroller architecture and that it would be a [memory-mapped](https://en.wikipedia.org/wiki/Memory-mapped_I/O) peripheral. In actuality, the transceiver is on its own separate piece of silicon and connected to the microcontroller internally via a SPI peripheral which means it is NOT on the memory-map. It is possible to manually manipulate the bits in the registers for the SPI0 peripheral to talk to the transceiver. We did this for one of the very first versions of firmware for our breakout board. However, we do not recommend this and urge users to make use of a SPI driver for the MKW01Z128 to facilitate communication with the transceiver.
-
-We are currently developing one and it can be found [here](https://github.com/wrh2/sputnik/tree/master/tools/drivers).
