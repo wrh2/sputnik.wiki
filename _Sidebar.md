@@ -15,3 +15,7 @@
     - [Project Proposal](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Proposal)
     - [Requirements](https://github.com/wrh2/sputnik/wiki/Phase-1-Requirements)
     - [Project Schedule](https://github.com/wrh2/sputnik/wiki/Phase-1-Project-Schedule)
+    - [Test plan](https://github.com/wrh2/sputnik/wiki/Phase-1-Test-Plan)
+    - [Bill of Materials](https://github.com/wrh2/sputnik/wiki/Bill-of-Materials-for-Phase-1)
+        - [LGR Parts Selection](https://github.com/wrh2/sputnik/wiki/LGR-Parts-Selection)
+        - [SysCon Parts Selection](https://github.com/wrh2/sputnik/wiki/SysCon-Parts-Selection)
