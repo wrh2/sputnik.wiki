@@ -1,1 +1,2 @@
-# Test
+- [Low Gain Radio](https://github.com/oresat/low-gain-radio/blob/master/docs/low-gain-radio_BOM.xlsx)
+- [System Controller](https://github.com/oresat/system-controller/blob/master/docs/BOM_SC.xls)
