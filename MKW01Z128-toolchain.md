@@ -107,3 +107,17 @@ You will see something like this...
         ```
 
 Now type target remote:3333 to attach gdb. You will want to set a breakpoint for main by typing b main. Then type c for continue and you will be within the main function of c3.c
+
+##### Example Auto Debug Procedure
+
+We recently updated our makefile to accommodate quick debug sessions.
+
+For example, you can check to see that your code compiles then flash it to the KW0x and automatically start up arm-none-eabi-gdb.
+
+Lets say you were working on lgr.c. You can compile to code as such:
+
+        > make lgr
+
+Then you can flash it to the KW0x and automatically start up arm-none-eabi-gdb as such:
+
+        > make gdb_lgr
