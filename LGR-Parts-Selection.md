@@ -43,7 +43,7 @@ Part: Power Amplifier
 Vendor: Mouser    
 Vendor Part No.: 873-SKY65116-21  
 [Datasheet](http://www.skyworksinc.com/uploads/documents/SKY65116_200510I.pdf)  
-Reasons: Able to provide 1W power output. Also has low voltage rails, but asks for a higher current draw.  
+Reasons: Able to provide 1W power output. Also has low voltage rails, but asks for a higher current draw (~1-1.3A).  
 Rad-Hard Analogue: N/A  
   
 #### U8 MAACOM MAAL-010704:  
@@ -61,7 +61,7 @@ Reasons: This part would be better than the one selected. Provides >0.6dB Noise 
 Part No.: SKY67110_396LF  
 Manufacturer: SkyWorks  
 [Datasheet](http://www.skyworksinc.com/uploads/documents/SKY67110_396LF_201792B.pdf)  
-Reasons: Brand new part from Skyworks. Would work better than what we have. Has a gain of ~21dB at desired frequency and a noise figure of 0.65dB at 25C and around 0.5dB at 40C.  
+Reasons: Brand new part from Skyworks. Would work better than what we have. Has a gain of ~21dB at desired frequency and a noise figure of 0.65dB at 25C and around 0.5dB at 40C. Seems like a slightly more complicated setup however.   
 
 #### U9 SkyWorks SKY13405_490F:    
 Part: RF Switch   
@@ -70,6 +70,11 @@ Vendor Part No.: 863-1649-1-ND
 [Datasheet](http://www.skyworksinc.com/uploads/documents/SKY13405_490LF_201609I.pdf)  
 Reasons: Comes from SkyWorks which has been a reliable manufacturer for RF parts for this project (such as the PA). Small footprint, it has a low insertion loss and works within the desired frequency range.   
 Rad-Hard Analogue: N/A  
+**_Alternatives_**     
+Part No.: PE42723A-Z      
+Manufacturer: Peregrine-Semiconductor    
+[Datasheet](http://www.psemi.com/pdf/datasheets/pe42723ds.pdf)  
+Reasons: Better footprint for the way the kw0x outputs Tx and Rx. This would get rid of the need for an inverter. Also has a better insertion loss and similar footprint. This switch is a possibility for the next revision of the LGR.  
 
 #### U4 Texas Instruments LP5907MFX-3.3:  
 Part: LNA LDO  
@@ -350,3 +355,5 @@ Vendor: Digi-Key
 Vendor Part No.: 311-0.0GRTR-ND  
 [Datasheet](http://www.yageo.com/documents/recent/PYu-RC_Group_51_RoHS_L_04.pdf)  
 Reasons: Used for the separate ground between the signal and the LEDs for debugging. DNPs for launch. 
+
+
