@@ -1,4 +1,4 @@
-# Parts Selection for Low Gain Radio (Work in Progress)  
+# Parts Selection for Low Gain Radio
 **Table of Contents**
  * [Microcontroller](https://github.com/wrh2/sputnik/wiki/LGR-Parts-Selection#u1-nxp-mkw01z128)   
  * [PA](https://github.com/wrh2/sputnik/wiki/LGR-Parts-Selection#u2-skyworks-sky65116)  
