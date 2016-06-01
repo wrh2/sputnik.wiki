@@ -1,8 +1,8 @@
 # Parts Selection for Low Gain Radio (Work in Progress)  
 **Table of Contents**
  * [Microcontroller](https://github.com/wrh2/sputnik/wiki/LGR-Parts-Selection#u1-nxp-mkw01z128)   
- * [PA](https://github.com/wrh2/sputnik/wiki/LGR-Parts-Selection#U2-SkyWorks-SKY65116)  
- * [LNA](https://github.com/wrh2/sputnik/wiki/LGR-Parts-Selection#U8-MAACOM-MAAL-010704)  
+ * [PA](https://github.com/wrh2/sputnik/wiki/LGR-Parts-Selection#u2-skyworks-sky65116)  
+ * [LNA](https://github.com/wrh2/sputnik/wiki/LGR-Parts-Selection#u8-maacom-maal-010704)  
  * [RF-Switch](https://github.com/wrh2/sputnik/wiki/LGR-Parts-Selection#u9-skyworks-sky13405_490f)  
  * [MCU LDO](https://github.com/wrh2/sputnik/wiki/LGR-Parts-Selection#u4-texas-instruments-lp5907mfx-33)  
  * [PA LDO](https://github.com/wrh2/sputnik/wiki/LGR-Parts-Selection#u7-st-microelectronics-dm00102135)
