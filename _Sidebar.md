@@ -19,3 +19,4 @@
     - [Bill of Materials](https://github.com/wrh2/sputnik/wiki/Bill-of-Materials-for-Phase-1)
         - [LGR Parts Selection](https://github.com/wrh2/sputnik/wiki/LGR-Parts-Selection)
         - [SysCon Parts Selection](https://github.com/wrh2/sputnik/wiki/SysCon-Parts-Selection)
+    - [Future Improvements](https://github.com/wrh2/sputnik/wiki/Future-Improvements)
