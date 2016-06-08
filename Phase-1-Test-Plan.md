@@ -216,6 +216,6 @@ Setup                     | Directional Antennas, Power supply, Test sites that 
 
 Step | Action | Expected Result | Pass/Fail | Comments |
 ---- | ------ | --------------- | --------- | -------- |
-1 | Record GPS coordinates of Setup A and Setup B. Use Coordinate Distance Calculator to get distance.  | Distance is at least 10km  |  |  |
+1 | Record GPS coordinates of Setup A and Setup B. Use Coordinate Distance Calculator to get distance.  | Distance is at least 10km  | PASS | Distance around 12km from OHSU to Rocky Butte |
 2 | Configure Setup A for TX and Setup B for RX. | Setup B power cycles  |  |  |
 3 | Configure Setup B for TX and Setup A for RX. | Setup A power cycles  |  |  |
