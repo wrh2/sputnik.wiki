@@ -17,9 +17,6 @@ written by Shan Quinney, William Harrington, and James Heath
     * [Test setup and calibration](https://github.com/oresat/low-gain-radio/blob/master/docs/Test_Plan_Sputnik_Capstone.md#test-setup-and-calibration)
 * [Component Tests](https://github.com/oresat/low-gain-radio/blob/master/docs/Test_Plan_Sputnik_Capstone.md#component-tests)
      * [Supply Range Test](https://github.com/oresat/low-gain-radio/blob/master/docs/Test_Plan_Sputnik_Capstone.md#supply-range-test)
-     * [Temperature Range Test](https://github.com/oresat/low-gain-radio/blob/master/docs/Test_Plan_Sputnik_Capstone.md#temperature-range-test)
-     * [Vacuum Test](https://github.com/oresat/low-gain-radio/blob/master/docs/Test_Plan_Sputnik_Capstone.md#vacuum-test)
-* [System Tests](https://github.com/oresat/low-gain-radio/blob/master/docs/Test_Plan_Sputnik_Capstone.md#system-tests)
     * [Radio Communication Test](https://github.com/oresat/low-gain-radio/blob/master/docs/Test_Plan_Sputnik_Capstone.md#radio-communication-test)
     * [Control Test](https://github.com/oresat/low-gain-radio/blob/master/docs/Test_Plan_Sputnik_Capstone.md#control-test)
     * [Command Test](https://github.com/oresat/low-gain-radio/blob/master/docs/Test_Plan_Sputnik_Capstone.md#command-test)
@@ -47,7 +44,13 @@ written by Shan Quinney, William Harrington, and James Heath
 
 05/14/16 - Grammar corrections in introduction.
 
-05/16/16 - Removed "Test Setup and Calibration" section from the document. Revised Temperature Test with updated procedure. (Shan)
+05/16/16 - Removed "Test Setup and Calibration" section from the document. Revised Temperature Test with updated procedure. (Shan)  
+
+06/01/16 - Added test results for some of the tests (Jake)  
+
+06/05/16 - More updated test results (Jake)  
+
+06/08/16 - Removed untested tests (Jake)
 
 ### Introduction
 
@@ -122,50 +125,6 @@ Step | Action | Expected Result | Pass/Fail | Comments |
 7 | Set voltage supply to 5V for SysCon | Measure V+ at 5V with multimeter  |  |  |
 8 | Check that XTAL is operating with oscillscope | Desired frequency is shown on oscilloscope  |  |  |  
 
-#### Temperature Range Test
-
-The Temperature Range Test is for checking that the LGR and SysCon operate in the range specified within the sputnik project requirements. Ideally, the LGR and SysCon will be inserted into an environmental chamber and chilled/heated to the min/max of this range. Because of time and resources, we will instead use an oven to test both the LGR and SC boards at the upper temperature bound and a mixture of dry ice and conventinal ice to test both boards at the lower temperature bounds. 
-
-                          |                              |
-------------------------- | ---------------------------- |
-Test Case Name            | Temperature Range Test       |
-Test ID#                  | Temp_1.00                    |
-Test Writer               | James Heath, Will Harrington, Shan Quinney | 
-Description               | The purpose of this test is to demonstrate the functionality of the board at the requirement range limits. |
-Tester Information        |    |
-Name of Tester            |    |
-Time/Date                 |    |
-Hardware Version          |    |
-Setup                     |    |
-
-Step | Action | Expected Result | Pass/Fail | Comments |
----- | ------ | --------------- | --------- | -------- |
-1 | Setup LGR for transmit operation. Place LGR in waterproof container. Place container in styrofoam cooler filled with mixture of dry ice and conventional ice to approximate -40C. | Power LEDs remain on while in chamber and bytes received outside of chamber by another LGR module |  |  |
-2 | Setup SysCon for operation. Place SysCon in waterproof container. Place container in styrofoam cooler filled with mixture of dry ice and conventional ice to approximate -40C.| UART LEDs blink while in chamber  |  |  |
-3 | Setup LGR for transmit operation.  Set oven temperature to 80C. Place LGR board in oven.| Power LEDs remain on while in chamber and bytes received outside of chamber by another LGR module |  |  |
-4 | Setup SysCon for operation. Set oven temperatrue to 80C. Place SysCon board in oven.| UART LEDs blink while in chamber  |  |  |
-
-#### Vacuum Test
-
-To ensure application in space, the sputnik board will need to be able to run within a vacuum. For this test, the board will be set in a vacuum chamber and again have its operations tested. 
-
-                          |                              |
-------------------------- | ---------------------------- |
-Test Case Name            | Vacuum Test                  |
-Test ID#                  | Vacuum_1.00                  |
-Test Writer               | James Heath, Will Harrington | 
-Description               | The purpose of this test is to demonstrate the functionality of the boards in a vacuum. |
-Tester Information        | Need to make sure power supply can supply modules with power while inside of chamber  |
-Name of Tester            |    |
-Time/Date                 |    |
-Hardware Version          |    |
-Setup                     | Power supply for powering modules |
-
-Step | Action | Expected Result | Pass/Fail | Comments |
----- | ------ | --------------- | --------- | -------- |
-1 | Hook up LGR and SysCon as specified in schematic | Power LEDs on for both modules  |  |  |
-2 | Setup modules inside of vacuum chamber | Power LEDs on for both modules  |  |  |
-3 | Commence vacuum test in chamber | Power LEDs remain on for both modules  |  |  |
 
 ### System Tests
 
