@@ -109,10 +109,10 @@ Test ID#                  | Supply_1.00                  |
 Test Writer               | James Heath, Will Harrington | 
 Description               | The purpose of this test is to demonstrate the functionality of the boards and their crystals at the required supply range limits. |
 Tester Information        |    |
-Name of Tester            |    |
-Time/Date                 |    |
-Hardware Version          |    |
-Setup                     |    |
+Name of Tester            |  James Heath (LGR), Shan Quinney & Michael Mathis (SC)  |
+Time/Date                 |  5/29/2016, 5/29/2016  |
+Hardware Version          |  LGR1.00, SC1.00  |
+Setup                     |  Oscilloscope and Power supply in LID  |
 
 Step | Action | Expected Result | Pass/Fail | Comments |
 ---- | ------ | --------------- | --------- | -------- |
@@ -188,10 +188,10 @@ Test ID#                  | CMD_1.00                     |
 Test Writer               | Will Harrington              | 
 Description               | The purpose of this test is to demonstrate the effectiveness of the system controller to execute commands |
 Tester Information        |    |
-Name of Tester            |    |
-Time/Date                 |    |
-Hardware Version          |    |
-Setup                     |    |
+Name of Tester            |  Michael Mathis & Shan Quinney  |
+Time/Date                 |  6/2/2016  |
+Hardware Version          |  SC1.00  |
+Setup                     |  Sent commands across JTAG interface, viewed LEDs for results |
 
 Step | Action | Expected Result | Pass/Fail | Comments |
 ---- | ------ | --------------- | --------- | -------- |
