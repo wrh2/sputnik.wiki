@@ -54,6 +54,8 @@ written by Shan Quinney, William Harrington, and James Heath
 
 06/09/16 - Added final test results (Jake)  
 
+06/09/16 - Added Control test results (Jake)
+
 ### Introduction
 
 #### Purpose
