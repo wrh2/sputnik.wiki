@@ -59,7 +59,7 @@ This phase of development is underway as of January 4, 2016. Below are the curre
    - 2 fully working Sputnik boards in the CubeSat 0 form factor (determined by PSAS)
    - UART to Sputnik radio adapter for test/debug
 - **Firmware**
-   - Basic Sputnik functionality for KW0x microcontroller
+   - Basic Sputnik functionality for kw0x microcontroller
    - Low Gain Radio
       - Drivers
          - Radio (9.6 kbps bi-directional communication using GFSK)
@@ -69,8 +69,7 @@ This phase of development is underway as of January 4, 2016. Below are the curre
       - Drivers
          - I2C
          - UART
-      - Simple demonstration of monitoring of power system through I2C
-      - Simple demonstration of watchdog system to turn on and off other system blocks  
+      - Simple demonstration of monitoring of power system through I2C  
 - **System Level**
    - Radio works: 9.6 kbps bi-directional communication, using GFSK demonstrated over 10 km 
    - System controller can turn other blocks on and off
