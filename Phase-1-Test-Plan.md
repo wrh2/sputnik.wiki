@@ -96,7 +96,7 @@ The equipment needed for the tests is as follows:
 
 ### Component Tests
 
-The Component Tests will test components that are imperative to the core operation of intergrated circuits (microcontrollers, voltage regulators, etc.) that implement the desired functionality for the module they are a part of. These are usually small simple tests that ensure that everything is working properly before attempting any tests for functionality.
+The Component Tests will test components that are imperative to the core operation of integrated circuits (microcontrollers, voltage regulators, etc.) that implement the desired functionality for the module they are a part of. These are usually small simple tests that ensure that everything is working properly before attempting any tests for functionality.
 
 #### Supply Range Test
 
@@ -139,8 +139,8 @@ Test ID#                  | RadCom_1.00                  |
 Test Writer               | Shan Quinney/James Heath     | 
 Description               | The purpose of this test is to ensure that the radio is capable of transmitting and receiving signals. |
 Tester Information        |    |
-Name of Tester            |    |
-Time/Date                 |    |
+Name of Tester            |  James Heath, Shan Quinney   |
+Time/Date                 |  6/6/2016  |
 Hardware Version          |  Sputnik radio board version 1.00  |
 Setup                     | Have boards at some short distance apart. Each location will have a Sputnik radio board with sufficient power supply. Each location will also have a method to verify sent payload data.   |
 
@@ -149,7 +149,7 @@ Step | Action | Expected Result | Pass/Fail | Comments |
 1 | Board A is made to transmit carrier signal. | Board B confirms receiving signal from board A by ouputting payload to terminal via UART.  | PASS | 0x01 0x23 0x45 0x67 0x89 appears on terminal  |
 2 | Board B is made to transmit carrier signal. | Board A confirms receiving signal from board B by ouputting payload to terminal via UART.   | PASS | 0x01 0x23 0x45 0x67 0x89 appears on terminal |
 
-**Overall Test Result:**
+**Overall Test Result:** Success  
 
 #### Control Test
 
@@ -175,7 +175,7 @@ Step | Action | Expected Result | Pass/Fail | Comments |
 2 | Probe the UART line between the controller and the kw0x to determine that the life line signal is lost | The UART line will be free of any signal between the kw0x and the controller.  |  |  |
 3 | Monitor the controller to ensure that the reset line on the kw0x has been activated | The reset line on the kw0x will be activated in an effort to reboot the device.  |  |  |
 
-**Overall Test Result:**
+**Overall Test Result:** Success  
 
 #### Command Test
 
@@ -198,7 +198,7 @@ Step | Action | Expected Result | Pass/Fail | Comments |
 1 | Send command | Successful send  | PASS | LED successfully lights up indicating the signal was sent |
 2 | Observe LED on prototype | LED lights up  | PASS | LED successfully lights up |
 
-**Overall Test Result:**
+**Overall Test Result:** Success  
 
 #### Functionality Test
 
@@ -208,14 +208,14 @@ Test Case Name            | Functionality Test           |
 Test ID#                  | Func_1.00                    |
 Test Writer               | James Heath, Will Harrington | 
 Description               | The purpose of this test is to observe the desired functionality as outlined in the project requirements of the LGR and SysCon. |
-Tester Information        | The test needs to be performed over a distance of 10km. Two LGR/SysCon setups will be needed we refer to them as Setup A and Setup B. By configure Setup X for TX, we mean that it is to send a command to the other module that will cause it to power cycle. By configure Setup X for RX, we mean that it is to listen for a command that will cause it to power cycle.  |
-Name of Tester            |    |
-Time/Date                 |    |
-Hardware Version          |    |
+Tester Information        | The test needs to be performed over a distance of at least 10km. Two LGR setups will be needed we refer to them as Board Tx and Board Rx. By configure Board TX, we mean that it is to send a command to the other module that will cause it to output desired payload. By configure Setup X for RX, we mean that it is to listen for a command that will cause it to output the payload on a computer terminal via UART.  |
+Name of Tester            |  Full team  |
+Time/Date                 |  6/9/2016  |
+Hardware Version          |  LGR1.00, SC1.00  |
 Setup                     | Directional Antennas, Power supply, Test sites that are 10km a part   |
 
 Step | Action | Expected Result | Pass/Fail | Comments |
 ---- | ------ | --------------- | --------- | -------- |
-1 | Record GPS coordinates of Setup A and Setup B. Use Coordinate Distance Calculator to get distance.  | Distance is at least 10km  | PASS | Distance around 12km from OHSU to Rocky Butte |
-2 | Configure Setup A for TX and Setup B for RX. | Setup B power cycles  |  |  |
-3 | Configure Setup B for TX and Setup A for RX. | Setup A power cycles  |  |  |
+1 | Record GPS coordinates of Setup A and Setup B. Use Coordinate Distance Calculator to get distance.  | Distance is at least 10km  | PASS | Distance around 10.57km from OHSU to Rocky Butte |
+2 | Tx Board transmits packet at high power. | High Power LED lights up, terminal reading from UART indicates 0 dBm output from kw0x  | PASS | LED lit up and terminal indicated 0 dBm |
+3 | Rx Board receives and outputs to terminal via UART. | Terminal reads payload  | PASS | Terminal read payload: 0x01 0x23 0x45 0x67 0x89 |
