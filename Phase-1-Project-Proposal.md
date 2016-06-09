@@ -28,7 +28,7 @@ A **ground station** is a radio station located on earth that is designed for co
 
 #### Description
 
-The Portland State Aerospace Society (PSAS) needs a [command, control, and communications](https://en.wikipedia.org/wiki/Command_and_control#Derivative_terms) system for their [CubeSat project](http://oresat.org/). The focus of this project will be rapidly prototyping this module. The code name for the module is [**Sputnik**](https://en.wikipedia.org/wiki/Sputnik_1) because of it's requirements to be a simple, reliable space system.
+The Portland State Aerospace Society (PSAS) needs a [command, control, and communications](https://en.wikipedia.org/wiki/Command_and_control#Derivative_terms) system for their [CubeSat project](http://oresat.org/). The focus of this project will be rapidly prototyping this module. The code name for the module is [**Sputnik**](https://en.wikipedia.org/wiki/Sputnik_1) because of its requirements to be a simple, reliable space system.
 
 **Sputnik will have the following responsibilities:**
 * Long distance RF communications to and from a 400km Low Earth Orbit
