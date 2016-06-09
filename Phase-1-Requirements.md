@@ -9,7 +9,7 @@
 ### Background
 The second phase of development involves further developing the hardware for the device module and making it space ready.
 
-This phase of development is underway as of January 4, 2016. Below are the current requirements for the project which is now going by the code name "Sputnik". This name has been chosen based on the similarity to the Russian [Sputnik-1](https://en.wikipedia.org/wiki/Sputnik_1) to be a simple, reliable space system..
+This phase of development is underway as of January 4, 2016. Below are the current requirements for the project which is now going by the code name "Sputnik". This name has been chosen based on the similarity to the Russian [Sputnik-1](https://en.wikipedia.org/wiki/Sputnik_1) to be a simple, reliable space system.  
 
 ### Requirements
 * **Must** 
@@ -29,8 +29,8 @@ This phase of development is underway as of January 4, 2016. Below are the curre
     - System controller ("Controller")
         - Radiation tolerant analogue "system watchdog" controller  
         - Power switches to turn other blocks on and off  
-        - Monitor energy storage and energy harvesting systems (no)  
-        - Communication link with communication block (kind of)  
+        - Monitor energy storage and energy harvesting systems  
+        - Communication link with communication block  
     - CubeSat requirements
         - Conforms to latest CubeSat specification where applicable  
         - Fits in 1/4 1U CubeSat  
@@ -70,10 +70,10 @@ This phase of development is underway as of January 4, 2016. Below are the curre
          - I2C
          - UART
       - Simple demonstration of monitoring of power system through I2C
-      - Simple demonstration of watchdog system to turn on and off other system blocks (????)  
+      - Simple demonstration of watchdog system to turn on and off other system blocks  
 - **System Level**
    - Radio works: 9.6 kbps bi-directional communication, using GFSK demonstrated over 10 km 
-   - System controller can turn other blocks on and off (maybe?)
+   - System controller can turn other blocks on and off
 
 ### Documents
 [Requirements Document (PDF format)](https://github.com/wrh2/sputnik/blob/master/Phase1/requirements/sputnik_product_development_specification.pdf)
