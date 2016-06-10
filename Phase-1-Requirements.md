@@ -62,7 +62,7 @@ This phase of development is underway as of January 4, 2016. Below are the curre
    - Basic Sputnik functionality for kw0x microcontroller
    - Low Gain Radio
       - Drivers
-         - Radio (9.6 kbps bi-directional communication using GFSK)
+         - Radio (2.4 kbps bi-directional communication using GFSK)
          - SPI
          - UART
    - System Controller
@@ -71,7 +71,7 @@ This phase of development is underway as of January 4, 2016. Below are the curre
          - UART
       - Simple demonstration of monitoring of power system through I2C  
 - **System Level**
-   - Radio works: 9.6 kbps bi-directional communication, using GFSK demonstrated over 10 km 
+   - Radio works: 2.4 kbps bi-directional communication, using GFSK demonstrated over 10 km 
    - System controller can turn other blocks on and off
 
 ### Documents
