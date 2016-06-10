@@ -2,7 +2,7 @@ Low Gain Radio Eagle files for Schematic and Layout:
 
 [Eagle Schematic](https://github.com/oresat/low-gain-radio/blob/master/eagle/low-gain-radio.sch) 
 
-![LGR Schematic image](http://i.imgur.com/gzSBcqH.png)
+![LGR Schematic image](http://i.imgur.com/ERR1GuY.png)
    
 [Eagle Layout](https://github.com/oresat/low-gain-radio/blob/master/eagle/low-gain-radio.brd) 
 
