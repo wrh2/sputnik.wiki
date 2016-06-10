@@ -20,4 +20,7 @@
     - [Bill of Materials](https://github.com/wrh2/sputnik/wiki/Bill-of-Materials-for-Phase-1)
         - [LGR Parts Selection](https://github.com/wrh2/sputnik/wiki/LGR-Parts-Selection)
         - [SysCon Parts Selection](https://github.com/wrh2/sputnik/wiki/SysCon-Parts-Selection)
+    - Firmware
+        - [LGR Firmware](https://github.com/oresat/low-gain-radio/tree/master/firmware)
+        - [SysCon Firmware](https://github.com/oresat/system-controller/tree/master/firmware)
 
