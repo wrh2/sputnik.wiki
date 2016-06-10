@@ -4,7 +4,6 @@
 * [Background](https://github.com/wrh2/sputnik/wiki/Phase-1-Requirements#background)
 * [Requirements](https://github.com/wrh2/sputnik/wiki/Phase-1-Requirements#requirements)
 * [Deliverables](https://github.com/wrh2/sputnik/wiki/Phase-1-Requirements#deliverables)
-* [Documents](https://github.com/wrh2/sputnik/wiki/Phase-1-Requirements#documents)
 
 ### Background
 The second phase of development involves further developing the hardware for the device module and making it space ready.
@@ -73,8 +72,3 @@ This phase of development is underway as of January 4, 2016. Below are the curre
 - **System Level**
    - Radio works: 2.4 kbps bi-directional communication, using GFSK demonstrated over 10 km 
    - System controller can turn other blocks on and off
-
-### Documents
-[Requirements Document (PDF format)](https://github.com/wrh2/sputnik/blob/master/Phase1/requirements/sputnik_product_development_specification.pdf)
-
-[Requirements Document (LaTex Source)](https://github.com/wrh2/sputnik/blob/master/Phase1/requirements/sputnik_product_development_specification.tex)
