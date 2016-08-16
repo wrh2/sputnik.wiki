@@ -18,7 +18,7 @@ This phase of development is underway as of January 4, 2016. Below are the curre
         - Operate in the 70 cm band (436 to 438 MHz)
             - Use IARU specified frequency for RF comms and make appropriate changes if necessary
         - Meet FCC Amateur Radio Licensing requirements (Title 47 CFR part 97)
-        - Meet 10km link budget
+        - Meet 400km link budget
         - Have bidirectional communication interface to Payload via UART
         - Local storage for communication in/out queues
     - Energy storage
